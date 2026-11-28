@@ -9,13 +9,13 @@ const EJEMPLO = "Contenido de ejemplo.";
 const PUBLICADO = "2026-10-01T15:00:00.000Z";
 
 // Imágenes de las secciones: fotografías originales generadas con IA, en frontend/public/imagenes/contenido/.
-// Moris solo es mascota de la interfaz y sello de las insignias (ids 4 y 5).
+// Las insignias (ids 4 y 5) son medallones, en frontend/public/imagenes/insignias/; Moris no es imagen de la base.
 export const imagenes = [
   { id: 1, ruta: "/imagenes/contenido/codigo-de-etica.webp", textoAlternativo: "Cuaderno abierto con notas junto a una laptop, sobre un escritorio de madera.", pie: null },
   { id: 2, ruta: "/imagenes/contenido/principios-acm.webp", textoAlternativo: "Balanza de latón sobre un escritorio, junto a una laptop cerrada.", pie: null },
   { id: 3, ruta: "/imagenes/contenido/dato-personal.webp", textoAlternativo: "Tarjeta de identificación junto a un candado pequeño sobre una mesa de madera.", pie: null },
-  { id: 4, ruta: "/marca/moris-principal.png", textoAlternativo: "Sello del módulo «Ética profesional en TI»: Moris de frente.", pie: null },
-  { id: 5, ruta: "/marca/moris-triste.png", textoAlternativo: "Sello del módulo «Propiedad intelectual»: Moris pensativo.", pie: null },
+  { id: 4, ruta: "/imagenes/insignias/etica-profesional.webp", textoAlternativo: "Insignia del módulo «Ética profesional en TI»: una balanza dentro de un medallón.", pie: null },
+  { id: 5, ruta: "/imagenes/insignias/privacidad-y-datos-personales.webp", textoAlternativo: "Insignia del módulo «Propiedad intelectual»: una base de datos con candado dentro de un medallón.", pie: null },
   { id: 6, ruta: "/imagenes/contenido/cancelacion-datos.webp", textoAlternativo: "Mano tachando una línea en un cuaderno abierto, con una planta al fondo.", pie: null },
   { id: 7, ruta: "/imagenes/contenido/autoria-del-codigo.webp", textoAlternativo: "Libro abierto y pluma fuente sobre una mesa de madera junto a una laptop.", pie: null },
   { id: 8, ruta: "/imagenes/contenido/licencia-de-software.webp", textoAlternativo: "Documento firmado con un sello de cera y una llave pequeña sobre una mesa.", pie: null },

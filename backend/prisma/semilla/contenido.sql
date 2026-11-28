@@ -13,13 +13,13 @@ END
 $semilla$;
 
 -- imagen: ids 1 a 8. Las de las secciones son fotografías originales generadas con IA
--- (frontend/public/imagenes/contenido/); Moris solo es sello de las insignias (ids 4 y 5).
+-- (frontend/public/imagenes/contenido/); las insignias (ids 4 y 5) son medallones (frontend/public/imagenes/insignias/).
 INSERT INTO imagen (ruta, texto_alternativo, pie) VALUES
   ('/imagenes/contenido/codigo-de-etica.webp', 'Cuaderno abierto con notas junto a una laptop, sobre un escritorio de madera.', NULL),
   ('/imagenes/contenido/principios-acm.webp', 'Balanza de latón sobre un escritorio, junto a una laptop cerrada.', NULL),
   ('/imagenes/contenido/dato-personal.webp', 'Tarjeta de identificación junto a un candado pequeño sobre una mesa de madera.', NULL),
-  ('/marca/moris-principal.png', 'Sello del módulo «Ética profesional en TI»: Moris de frente.', NULL),
-  ('/marca/moris-triste.png', 'Sello del módulo «Propiedad intelectual»: Moris pensativo.', NULL),
+  ('/imagenes/insignias/etica-profesional.webp', 'Insignia del módulo «Ética profesional en TI»: una balanza dentro de un medallón.', NULL),
+  ('/imagenes/insignias/privacidad-y-datos-personales.webp', 'Insignia del módulo «Propiedad intelectual»: una base de datos con candado dentro de un medallón.', NULL),
   ('/imagenes/contenido/cancelacion-datos.webp', 'Mano tachando una línea en un cuaderno abierto, con una planta al fondo.', NULL),
   ('/imagenes/contenido/autoria-del-codigo.webp', 'Libro abierto y pluma fuente sobre una mesa de madera junto a una laptop.', NULL),
   ('/imagenes/contenido/licencia-de-software.webp', 'Documento firmado con un sello de cera y una llave pequeña sobre una mesa.', NULL);
