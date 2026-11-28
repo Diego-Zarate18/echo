@@ -5,5 +5,5 @@ insignia:
   nombre: Privacidad y datos personales
   descripcion: Completaste el módulo «Privacidad y datos personales».
   imagen:
-    ruta: /marca/moris-feliz.png
-    texto_alternativo: "Sello del módulo «Privacidad y datos personales»: Moris sonriendo."
+    ruta: /imagenes/insignias/privacidad-y-datos-personales.webp
+    texto_alternativo: "Insignia del módulo «Privacidad y datos personales»: una base de datos con candado dentro de un medallón."

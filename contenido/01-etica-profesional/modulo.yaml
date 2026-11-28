@@ -5,5 +5,5 @@ insignia:
   nombre: Ética profesional
   descripcion: Completaste el módulo «Ética profesional en TI».
   imagen:
-    ruta: /marca/moris-principal.png
-    texto_alternativo: "Sello del módulo «Ética profesional en TI»: Moris de frente."
+    ruta: /imagenes/insignias/etica-profesional.webp
+    texto_alternativo: "Insignia del módulo «Ética profesional en TI»: una balanza dentro de un medallón."
