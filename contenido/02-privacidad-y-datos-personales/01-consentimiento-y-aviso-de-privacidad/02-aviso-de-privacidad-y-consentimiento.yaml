@@ -1,0 +1,84 @@
+actividad:
+  titulo: "Actividad: aviso de privacidad y consentimiento"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál de estos elementos debe incluir el aviso de privacidad?
+      retroalimentacion: El artículo 15 pide, entre otros, la identidad del responsable, los datos, las finalidades y los medios para ejercer los derechos ARCO.
+      fundamento: lfpdppp-15
+      leccion_repaso: aviso-de-privacidad-y-consentimiento
+      opciones:
+        - texto: Las finalidades para las que se usarán los datos.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El código fuente de la aplicación.
+          valor: 0
+          retroalimentacion: No. El aviso explica el tratamiento, no la implementación.
+        - texto: El nombre de cada empleado que verá los datos.
+          valor: 0
+          retroalimentacion: La ley pide la identidad del responsable, no de cada empleado.
+    - tipo: opcion_multiple
+      enunciado: Tu app pide el número de cuenta bancaria para domiciliar pagos. ¿Qué tipo de consentimiento necesitas?
+      retroalimentacion: Los datos financieros o patrimoniales requieren consentimiento expreso.
+      fundamento: lfpdppp-7
+      leccion_repaso: aviso-de-privacidad-y-consentimiento
+      opciones:
+        - texto: Expreso.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Tácito; basta con mostrar el aviso.
+          valor: 0
+          retroalimentacion: Para datos financieros no basta el tácito.
+        - texto: Ninguno, porque el pago lo pidió el usuario.
+          valor: 0
+          retroalimentacion: El tratamiento de datos financieros requiere consentimiento expreso.
+    - tipo: verdadero_falso
+      enunciado: Para tratar datos sensibles, como los de salud, basta con una casilla de «Acepto» ya marcada en el formulario.
+      retroalimentacion: Los datos sensibles requieren consentimiento expreso y por escrito, con firma o un mecanismo de autenticación; una casilla premarcada ni siquiera es una acción del titular.
+      fundamento: lfpdppp-8
+      leccion_repaso: aviso-de-privacidad-y-consentimiento
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. Hace falta consentimiento expreso y por escrito.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: verdadero_falso
+      enunciado: Si recabaste correos para enviar recibos, puedes usarlos para mandar publicidad sin pedir nada más.
+      retroalimentacion: Usar los datos para una finalidad distinta a la del aviso requiere un nuevo consentimiento.
+      fundamento: lfpdppp-11
+      leccion_repaso: aviso-de-privacidad-y-consentimiento
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. La publicidad es una finalidad distinta.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+casos:
+  - titulo: "Caso: la casilla premarcada"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          En el registro de una tienda en línea, tu líder te pide que la casilla «Acepto compartir mis datos con
+          empresas aliadas para recibir ofertas» aparezca ya marcada y en letra pequeña, «para que más gente la
+          acepte». ¿Qué haces?
+        fundamento: lfpdppp-6
+        opciones:
+          - texto: Propongo dejarla sin marcar, separada de la aceptación del registro y explicada con claridad en el aviso.
+            valor: 1
+            consecuencia: Menos personas la aceptan, pero quienes lo hacen lo hacen de verdad y la tienda puede demostrar su consentimiento.
+            retroalimentacion: Respetas la licitud y la lealtad, y logras un consentimiento que sí vale.
+            fundamento: lfpdppp-6
+          - texto: La dejo marcada, pero con letra de tamaño normal.
+            valor: 0.5
+            consecuencia: Se lee mejor, pero muchas personas siguen sin notar que ya estaba marcada.
+            retroalimentacion: Mejoras la claridad, pero una casilla premarcada no demuestra una decisión del titular.
+            fundamento: lfpdppp-7
+          - texto: La hago como me pidieron.
+            valor: 0
+            consecuencia: Clientes reciben ofertas de empresas que no conocen y presentan quejas ante la autoridad.
+            retroalimentacion: Es un medio engañoso para obtener consentimiento; la ley pide recabar datos sin engaños.
+            fundamento: lfpdppp-6

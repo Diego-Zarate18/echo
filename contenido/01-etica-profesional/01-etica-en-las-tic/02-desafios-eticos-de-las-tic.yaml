@@ -1,0 +1,85 @@
+actividad:
+  titulo: "Actividad: desafíos éticos de las TIC"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: Un sistema de análisis facial falla mucho más con mujeres de piel oscura que con hombres de piel clara. ¿Cuál es la causa más probable?
+      retroalimentacion: El sesgo casi siempre viene de datos de entrenamiento que no representan a todos los grupos.
+      fundamento: acm-1-4
+      leccion_repaso: desafios-eticos-de-las-tic
+      opciones:
+        - texto: Los datos con que se entrenó tenían pocos rostros de ese grupo.
+          valor: 1
+          retroalimentacion: Correcto. Es un sesgo de representación en los datos.
+        - texto: El programador lo hizo a propósito.
+          valor: 0
+          retroalimentacion: Casi nunca es intencional; por eso hay que buscarlo activamente.
+        - texto: Es imposible reconocer ciertos rostros.
+          valor: 0
+          retroalimentacion: No. Con datos representativos el error baja para todos los grupos.
+    - tipo: verdadero_falso
+      enunciado: Según el Código de ACM, no diseñar para la accesibilidad puede ser una discriminación injusta.
+      retroalimentacion: El principio 1.4 lo dice así. Excluir a personas con discapacidad también es discriminar.
+      fundamento: acm-1-4
+      leccion_repaso: desafios-eticos-de-las-tic
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: El principio 1.4 sí lo dice.
+    - tipo: relacion
+      enunciado: Relaciona cada desafío con un ejemplo.
+      retroalimentacion: Cada desafío aparece en decisiones concretas de diseño.
+      leccion_repaso: desafios-eticos-de-las-tic
+      parejas:
+        - izquierda: Sesgo algorítmico
+          derecha: Un filtro de currículums que descarta más a las mujeres
+        - izquierda: Brecha digital
+          derecha: Una plataforma que solo funciona con internet rápido
+        - izquierda: Diseño adictivo
+          derecha: Notificaciones constantes para que no cierres la aplicación
+        - izquierda: Desinformación
+          derecha: Un video falso creado con IA que circula como real
+    - tipo: opcion_multiple
+      enunciado: ¿Qué pregunta resume todos los desafíos éticos de esta lección?
+      retroalimentacion: El principio 3.1 pide que el bien público sea la preocupación central.
+      fundamento: acm-3-1
+      leccion_repaso: desafios-eticos-de-las-tic
+      opciones:
+        - texto: ¿A quién beneficia y a quién puede dañar lo que construyo?
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: ¿Cómo lo termino más rápido?
+          valor: 0
+          retroalimentacion: La rapidez importa, pero no sustituye pensar en las personas afectadas.
+        - texto: ¿Lo hace también la competencia?
+          valor: 0
+          retroalimentacion: Que otros lo hagan no lo vuelve correcto.
+casos:
+  - titulo: "Caso: la racha que no deja dormir"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Trabajas en una aplicación de tareas para estudiantes de secundaria. Tu líder de proyecto quiere subir el
+          uso diario: propone una «racha» que se pierde si el estudiante no entra antes de la medianoche, y
+          notificaciones cada hora desde las 8 de la noche para recordárselo. ¿Qué haces?
+        fundamento: acm-1-2
+        opciones:
+          - texto: Explico el riesgo para el sueño y el bienestar de menores y propongo recordatorios que el estudiante elija, sin castigos ni avisos nocturnos.
+            valor: 1
+            consecuencia: El equipo adopta recordatorios opcionales. El uso crece menos rápido, pero sin quejas de familias ni escuelas.
+            retroalimentacion: Pones el bienestar de las personas usuarias antes que la métrica, y ofreces una alternativa útil.
+            fundamento: acm-1-2
+          - texto: Implemento la racha, pero sin las notificaciones nocturnas.
+            valor: 0.5
+            consecuencia: Se reduce el daño más visible, pero la presión de no perder la racha sigue empujando a entrar a diario.
+            retroalimentacion: Reduces el daño, pero la mecánica que lo causa sigue ahí.
+            fundamento: acm-3-1
+          - texto: Lo implemento tal como lo piden; la decisión es del líder.
+            valor: 0
+            consecuencia: Semanas después, varias familias se quejan de que sus hijos se desvelan para no perder la racha.
+            retroalimentacion: Como profesional también respondes por el daño previsible de lo que construyes.
+            fundamento: acm-1-2

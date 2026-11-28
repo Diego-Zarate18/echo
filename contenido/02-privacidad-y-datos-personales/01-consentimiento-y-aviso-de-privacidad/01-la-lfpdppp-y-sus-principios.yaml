@@ -1,0 +1,86 @@
+actividad:
+  titulo: "Actividad: la LFPDPPP y sus principios"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál de estos es un dato personal según la LFPDPPP?
+      retroalimentacion: Es dato personal cualquier información que identifica o permite identificar a una persona física.
+      fundamento: lfpdppp-2-v
+      leccion_repaso: la-lfpdppp-y-sus-principios
+      opciones:
+        - texto: La dirección de correo de una usuaria de tu app.
+          valor: 1
+          retroalimentacion: Correcto. Permite identificarla.
+        - texto: El promedio de ventas de una tienda, sin datos de clientes.
+          valor: 0
+          retroalimentacion: Es un dato agregado que no identifica a nadie.
+        - texto: El nombre de una empresa.
+          valor: 0
+          retroalimentacion: La ley protege a personas físicas, no a empresas.
+    - tipo: verdadero_falso
+      enunciado: El historial de consultas médicas de una persona es un dato sensible.
+      retroalimentacion: Los datos de salud tocan la esfera más íntima de la persona y su mal uso puede discriminarla.
+      fundamento: lfpdppp-2-vi
+      leccion_repaso: la-lfpdppp-y-sus-principios
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí lo es. La salud es un ejemplo típico de dato sensible.
+    - tipo: relacion
+      enunciado: Relaciona cada principio con lo que pide.
+      retroalimentacion: El artículo 5 de la LFPDPPP enumera ocho principios; aquí tienes cuatro.
+      fundamento: lfpdppp-5
+      leccion_repaso: la-lfpdppp-y-sus-principios
+      parejas:
+        - izquierda: Finalidad
+          derecha: Usar los datos solo para lo que se informó
+        - izquierda: Proporcionalidad
+          derecha: Pedir solo los datos necesarios
+        - izquierda: Calidad
+          derecha: Mantener los datos exactos y actualizados
+        - izquierda: Licitud
+          derecha: Obtener los datos sin engaños
+    - tipo: opcion_multiple
+      enunciado: Una app de recetas pide la fecha de nacimiento, la CURP y el estado civil para crear una cuenta. ¿Qué principio se incumple con más claridad?
+      retroalimentacion: El principio de proporcionalidad pide tratar solo los datos necesarios para la finalidad.
+      fundamento: lfpdppp-12
+      leccion_repaso: la-lfpdppp-y-sus-principios
+      opciones:
+        - texto: Proporcionalidad.
+          valor: 1
+          retroalimentacion: Correcto. Una app de recetas no necesita esos datos.
+        - texto: Calidad.
+          valor: 0
+          retroalimentacion: La calidad trata de que los datos sean exactos, no de cuántos se piden.
+        - texto: Responsabilidad.
+          valor: 0
+          retroalimentacion: Se relaciona, pero el problema directo es pedir datos de más.
+casos:
+  - titulo: "Caso: el campo que nadie pidió"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Desarrollas el registro de una app de citas para un salón de belleza. El área de mercadotecnia te pide
+          agregar al formulario campos obligatorios de ingreso mensual y religión «por si sirven para campañas
+          después». La app solo necesita nombre, teléfono y correo para agendar citas. ¿Qué haces?
+        fundamento: lfpdppp-12
+        opciones:
+          - texto: Explico que esos datos no son necesarios para agendar citas, que la religión es un dato sensible y propongo dejar solo los campos necesarios.
+            valor: 1
+            consecuencia: Mercadotecnia acepta quitar los campos. El registro queda más corto y más personas lo terminan.
+            retroalimentacion: Aplicas la proporcionalidad y reconoces que pedir datos sensibles exige mucho más cuidado.
+            fundamento: lfpdppp-12
+          - texto: Los agrego, pero como opcionales.
+            valor: 0.5
+            consecuencia: Algunas personas los llenan sin saber para qué se usarán.
+            retroalimentacion: Mejor que obligatorios, pero sigues pidiendo datos sin una finalidad clara.
+            fundamento: lfpdppp-11
+          - texto: Los agrego como obligatorios; es lo que me pidieron.
+            valor: 0
+            consecuencia: Varias clientas abandonan el registro y una presenta una queja por la pregunta sobre su religión.
+            retroalimentacion: Pides datos que la finalidad no justifica, incluido un dato sensible.
+            fundamento: lfpdppp-2-vi

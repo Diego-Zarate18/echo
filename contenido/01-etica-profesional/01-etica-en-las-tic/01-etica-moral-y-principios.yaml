@@ -1,0 +1,73 @@
+actividad:
+  titulo: "Actividad: ética, moral y principios"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Qué distingue a la ética de la moral?
+      retroalimentacion: La moral son las normas que comparte una sociedad; la ética reflexiona sobre ellas y pregunta por qué algo es correcto.
+      leccion_repaso: etica-moral-y-principios
+      opciones:
+        - texto: La ética reflexiona sobre las normas y pregunta por qué algo es correcto.
+          valor: 1
+          retroalimentacion: "Correcto: la ética busca razones, no solo costumbres."
+        - texto: La ética son las costumbres de un grupo y la moral, las leyes del país.
+          valor: 0
+          retroalimentacion: "No: las costumbres compartidas son la moral, y ninguna de las dos es la ley."
+        - texto: Son lo mismo; solo cambia el nombre.
+          valor: 0
+          retroalimentacion: Se usan como sinónimos, pero no lo son.
+    - tipo: verdadero_falso
+      enunciado: Si en un equipo es costumbre copiar código sin revisar su licencia, hacerlo es correcto.
+      retroalimentacion: Que algo sea común no lo vuelve correcto. Usar código ajeno exige respetar su licencia.
+      fundamento: acm-1-5
+      leccion_repaso: etica-moral-y-principios
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: "No: una costumbre no sustituye la reflexión ética ni las licencias."
+        - texto: Falso
+          valor: 1
+          retroalimentacion: "Correcto: hay que revisar de quién es el código y si se puede usar."
+    - tipo: relacion
+      enunciado: Relaciona cada concepto con lo que es.
+      retroalimentacion: Moral, ética, principio y valor son cosas distintas que se apoyan entre sí.
+      leccion_repaso: etica-moral-y-principios
+      parejas:
+        - izquierda: Moral
+          derecha: Normas y creencias que comparte una sociedad
+        - izquierda: Ética
+          derecha: Reflexión sobre qué debemos hacer y por qué
+        - izquierda: Principio
+          derecha: Base de la que nacen reglas y formas de actuar
+        - izquierda: Valor
+          derecha: Cualidad que consideramos valiosa, como la honestidad
+    - tipo: opcion_multiple
+      enunciado: Según el primer principio del Código de ACM, ¿quiénes son partes interesadas en la computación?
+      retroalimentacion: El principio 1.1 reconoce que todas las personas son partes interesadas en la computación.
+      fundamento: acm-1-1
+      leccion_repaso: etica-moral-y-principios
+      opciones:
+        - texto: Todas las personas.
+          valor: 1
+          retroalimentacion: Correcto. Por eso tus decisiones técnicas deben pensar en todas ellas.
+        - texto: Solo los clientes que pagan.
+          valor: 0
+          retroalimentacion: No. El código pide pensar también en quien no paga ni elige el sistema.
+        - texto: Solo los programadores.
+          valor: 0
+          retroalimentacion: No. Quien usa el software se ve igual de afectado.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál de estas acciones es un deber de quien desarrolla software, más que de quien lo usa?
+      retroalimentacion: Proteger los datos desde el diseño es una responsabilidad de quien construye el sistema.
+      fundamento: acm-1-6
+      leccion_repaso: etica-moral-y-principios
+      opciones:
+        - texto: Pedir solo los datos personales que el sistema necesita.
+          valor: 1
+          retroalimentacion: Correcto. Es una decisión de diseño que toma quien desarrolla.
+        - texto: No compartir fotos de otras personas sin su permiso.
+          valor: 0
+          retroalimentacion: Es un deber de cualquier usuario, no específico de quien desarrolla.
+        - texto: No difundir noticias falsas.
+          valor: 0
+          retroalimentacion: Es un deber de cualquier usuario.

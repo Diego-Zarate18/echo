@@ -1,0 +1,93 @@
+titulo: Consentimiento y aviso de privacidad
+descripcion: Qué protege la LFPDPPP, sus ocho principios y cómo informar y pedir el consentimiento correctamente.
+publicado: true
+examen:
+  titulo: "Examen: Consentimiento y aviso de privacidad"
+  instrucciones: Responde todas las preguntas. No hay cronómetro y cada respuesta se guarda al elegirla. Apruebas con 70.
+  calificacion_minima: 70
+  minutos_espera: 20
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿A quién protege la LFPDPPP?
+      retroalimentacion: Protege a las personas físicas identificadas o identificables cuyos datos tratan los particulares.
+      fundamento: lfpdppp-2-v
+      leccion_repaso: la-lfpdppp-y-sus-principios
+      opciones:
+        - texto: A las personas físicas cuyos datos tratan empresas o personas privadas.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: A las empresas y sus secretos comerciales.
+          valor: 0
+          retroalimentacion: Los secretos comerciales no son datos personales.
+        - texto: Solo a quienes tienen una cuenta bancaria.
+          valor: 0
+          retroalimentacion: Protege a cualquier persona física, no solo a clientes bancarios.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál de estos es un dato sensible?
+      retroalimentacion: Son sensibles los datos cuyo mal uso puede discriminar o poner en riesgo grave a la persona, como sus creencias religiosas.
+      fundamento: lfpdppp-2-vi
+      leccion_repaso: la-lfpdppp-y-sus-principios
+      opciones:
+        - texto: Las creencias religiosas.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El nombre de usuario.
+          valor: 0
+          retroalimentacion: Es un dato personal, pero no sensible.
+        - texto: El color favorito.
+          valor: 0
+          retroalimentacion: No pone en riesgo grave ni permite discriminar.
+    - tipo: verdadero_falso
+      enunciado: El principio de calidad pide que los datos personales se mantengan exactos y actualizados.
+      retroalimentacion: El principio de calidad del artículo 5 pide datos exactos, completos y actualizados.
+      fundamento: lfpdppp-5
+      leccion_repaso: la-lfpdppp-y-sus-principios
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí lo pide.
+    - tipo: opcion_multiple
+      enunciado: Tu app recaba datos en el teléfono del usuario. ¿Cómo puedes presentar el aviso de privacidad?
+      retroalimentacion: En medios electrónicos se puede dar un aviso simplificado que indique dónde consultar el integral.
+      fundamento: lfpdppp-16
+      leccion_repaso: aviso-de-privacidad-y-consentimiento
+      opciones:
+        - texto: Con un aviso simplificado y un enlace al aviso integral.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: No hace falta aviso en una app.
+          valor: 0
+          retroalimentacion: El aviso se da en cualquier medio en que se recaben datos.
+        - texto: Solo si el usuario lo pide por correo.
+          valor: 0
+          retroalimentacion: El aviso se da antes de tratar los datos, sin que el usuario lo pida.
+    - tipo: verdadero_falso
+      enunciado: Una vez que una persona da su consentimiento, ya no puede retirarlo.
+      retroalimentacion: El consentimiento se puede revocar, y el aviso debe indicar cómo hacerlo.
+      fundamento: lfpdppp-7
+      leccion_repaso: aviso-de-privacidad-y-consentimiento
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. El consentimiento es revocable.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: Una clínica quiere guardar el diagnóstico de sus pacientes en su sistema. ¿Qué consentimiento necesita?
+      retroalimentacion: Los datos de salud son sensibles y requieren consentimiento expreso y por escrito.
+      fundamento: lfpdppp-8
+      leccion_repaso: aviso-de-privacidad-y-consentimiento
+      opciones:
+        - texto: Expreso y por escrito, con firma o un mecanismo de autenticación.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Tácito; basta con poner el aviso en la recepción.
+          valor: 0
+          retroalimentacion: Para datos sensibles no basta el consentimiento tácito.
+        - texto: Expreso de palabra.
+          valor: 0
+          retroalimentacion: Debe ser por escrito.

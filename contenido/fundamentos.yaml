@@ -1,0 +1,210 @@
+# Leyes, normas y códigos que citan las preguntas de Echo.
+# Fuentes verificadas el 28/11/2026:
+# - Código de Ética y Conducta Profesional de ACM, adoptado el 22 de junio de 2018.
+# - Código de Ética y Práctica Profesional de la Ingeniería de Software (ACM/IEEE-CS), versión 5.2.
+# - Ley Federal de Protección de Datos Personales en Posesión de los Particulares, DOF 20-03-2025,
+#   última reforma DOF 14-11-2025 (texto vigente de la Cámara de Diputados).
+
+# --- Código de Ética y Conducta Profesional de ACM (2018) ---
+- clave: acm-1-1
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 1.1
+  descripcion: Contribuir a la sociedad y al bienestar humano, reconociendo que todas las personas son partes interesadas en la computación.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-1-2
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 1.2
+  descripcion: Evitar el daño. Prevenir consecuencias negativas importantes e injustas, corregir el daño no intencional y reportar los riesgos reales de un sistema.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-1-3
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 1.3
+  descripcion: Ser honesto y digno de confianza. Decir con claridad lo que un sistema puede y no puede hacer, y no engañar.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-1-4
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 1.4
+  descripcion: Ser justo y actuar para no discriminar. No diseñar para la inclusión y la accesibilidad puede ser una discriminación injusta.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-1-5
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 1.5
+  descripcion: Respetar el trabajo necesario para producir ideas, invenciones, obras creativas y artefactos de cómputo, incluidos los derechos de autor y las licencias.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-1-6
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 1.6
+  descripcion: Respetar la privacidad. Usar los datos personales solo para fines legítimos, recabar lo mínimo necesario y dejar que las personas entiendan y controlen sus datos.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-1-7
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 1.7
+  descripcion: Honrar la confidencialidad. Proteger la información confidencial y revelarla solo ante una violación de la ley o del Código, y a las autoridades adecuadas.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-2-5
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 2.5
+  descripcion: Evaluar de forma completa los sistemas de cómputo y sus impactos, incluido el análisis de los riesgos posibles.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-2-9
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 2.9
+  descripcion: Diseñar e implementar sistemas robusta y usablemente seguros, y avisar pronto a las personas afectadas cuando su seguridad se vulnere.
+  referencia: https://www.acm.org/code-of-ethics
+- clave: acm-3-1
+  tipo: codigo
+  nombre: Código de Ética y Conducta Profesional de ACM
+  articulo: Principio 3.1
+  descripcion: Asegurar que el bien público sea la preocupación central en todo trabajo profesional de cómputo.
+  referencia: https://www.acm.org/code-of-ethics
+
+# --- Código de Ética de la Ingeniería de Software (ACM/IEEE-CS, versión 5.2) ---
+- clave: se-1-publico
+  tipo: codigo
+  nombre: Código de Ética y Práctica Profesional de la Ingeniería de Software (ACM/IEEE-CS)
+  articulo: Principio 1, Público
+  descripcion: Actuar de forma congruente con el interés público.
+  referencia: https://www.computer.org/education/code-of-ethics
+- clave: se-2-cliente
+  tipo: codigo
+  nombre: Código de Ética y Práctica Profesional de la Ingeniería de Software (ACM/IEEE-CS)
+  articulo: Principio 2, Cliente y empleador
+  descripcion: Actuar en el mejor interés del cliente y del empleador, siempre que sea congruente con el interés público.
+  referencia: https://www.computer.org/education/code-of-ethics
+- clave: se-3-producto
+  tipo: codigo
+  nombre: Código de Ética y Práctica Profesional de la Ingeniería de Software (ACM/IEEE-CS)
+  articulo: Principio 3, Producto
+  descripcion: Asegurar que los productos y sus modificaciones cumplan los estándares profesionales más altos posibles.
+  referencia: https://www.computer.org/education/code-of-ethics
+- clave: se-4-juicio
+  tipo: codigo
+  nombre: Código de Ética y Práctica Profesional de la Ingeniería de Software (ACM/IEEE-CS)
+  articulo: Principio 4, Juicio
+  descripcion: Mantener la integridad y la independencia del juicio profesional.
+  referencia: https://www.computer.org/education/code-of-ethics
+
+# --- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (2025) ---
+- clave: lfpdppp-2-v
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 2, fracción V
+  descripcion: Datos personales son cualquier información de una persona física identificada o identificable.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-2-vi
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 2, fracción VI
+  descripcion: Datos sensibles son los que afectan la esfera más íntima de la persona o cuyo mal uso puede discriminarla o ponerla en riesgo grave, como la salud o las creencias.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-5
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 5
+  descripcion: Los principios de licitud, finalidad, lealtad, consentimiento, calidad, proporcionalidad, información y responsabilidad.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-6
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 6
+  descripcion: Los datos se recaban de forma lícita, sin medios engañosos ni fraudulentos, respetando la expectativa razonable de privacidad.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-7
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 7
+  descripcion: Todo tratamiento requiere consentimiento, expreso o tácito, salvo excepciones. Los datos financieros o patrimoniales requieren consentimiento expreso, y el consentimiento se puede revocar.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-8
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 8
+  descripcion: Los datos sensibles requieren consentimiento expreso y por escrito, con firma autógrafa, electrónica o un mecanismo de autenticación.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-11
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 11
+  descripcion: Principio de finalidad. Los datos solo se usan para las finalidades del aviso de privacidad; una finalidad distinta requiere un nuevo consentimiento.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-12
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 12
+  descripcion: Principio de proporcionalidad. Solo se tratan los datos necesarios, adecuados y relevantes para las finalidades.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-15
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 15
+  descripcion: Lo que debe contener el aviso de privacidad, como la identidad del responsable, los datos que se tratan, las finalidades y los medios para ejercer los derechos ARCO.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-16
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 16
+  descripcion: Cuando los datos se recaban por medios electrónicos, se da un aviso simplificado y se indica dónde consultar el aviso integral.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-18
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 18
+  descripcion: El responsable establece y mantiene medidas de seguridad administrativas, técnicas y físicas contra el daño, la pérdida, la alteración o el uso no autorizado de los datos.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-19
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 19
+  descripcion: Si una vulneración de seguridad afecta de forma significativa los derechos de la persona, el responsable debe informarle de forma inmediata.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-20
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 20
+  descripcion: Quienes intervienen en el tratamiento guardan confidencialidad, aun después de terminar su relación con el responsable.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-22
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 22
+  descripcion: Derecho de acceso. La persona puede conocer los datos que el responsable tiene de ella y cómo los trata.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-23
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 23
+  descripcion: Derecho de rectificación. La persona puede pedir que se corrijan sus datos inexactos, incompletos o desactualizados.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-24
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 24
+  descripcion: Derecho de cancelación. La persona puede pedir que sus datos dejen de estar en posesión del responsable; tras un periodo de bloqueo, se suprimen.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-26
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 26
+  descripcion: Derecho de oposición, incluido el tratamiento automatizado sin intervención humana que produce efectos jurídicos no deseados o afecta de forma significativa a la persona.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-31
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 31
+  descripcion: El responsable responde una solicitud ARCO en 20 días hábiles y, si procede, la hace efectiva en los 15 días hábiles siguientes.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+- clave: lfpdppp-34
+  tipo: ley
+  nombre: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+  articulo: Artículo 34
+  descripcion: El ejercicio de los derechos ARCO es gratuito; solo se pueden cobrar los costos de reproducción, copias o envío.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf

@@ -1,0 +1,93 @@
+titulo: Derechos ARCO y protección de datos
+descripcion: Qué derechos tiene cada persona sobre sus datos y cómo diseñar sistemas seguros que los respeten, incluso con inteligencia artificial.
+publicado: true
+examen:
+  titulo: "Examen: Derechos ARCO y protección de datos"
+  instrucciones: Responde todas las preguntas. No hay cronómetro y cada respuesta se guarda al elegirla. Apruebas con 70.
+  calificacion_minima: 70
+  minutos_espera: 20
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Qué significa la «R» de ARCO?
+      retroalimentacion: Rectificación es el derecho a corregir datos inexactos, incompletos o desactualizados.
+      fundamento: lfpdppp-23
+      leccion_repaso: derechos-arco
+      opciones:
+        - texto: Rectificación.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Revocación.
+          valor: 0
+          retroalimentacion: Revocar el consentimiento es posible, pero no es la «R» de ARCO.
+        - texto: Reproducción.
+          valor: 0
+          retroalimentacion: No es un derecho ARCO.
+    - tipo: verdadero_falso
+      enunciado: Cuando una persona cancela sus datos, primero se bloquean y después se suprimen.
+      retroalimentacion: La cancelación da lugar a un periodo de bloqueo, tras el cual los datos se suprimen.
+      fundamento: lfpdppp-24
+      leccion_repaso: derechos-arco
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí hay un periodo de bloqueo antes de suprimirlos.
+    - tipo: opcion_multiple
+      enunciado: La solicitud ARCO de un cliente procede. ¿Cuánto tiempo tiene la empresa para hacerla efectiva después de responder?
+      retroalimentacion: Tras responder en 20 días hábiles, tiene 15 días hábiles para hacerla efectiva.
+      fundamento: lfpdppp-31
+      leccion_repaso: derechos-arco
+      opciones:
+        - texto: 15 días hábiles.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: 1 año.
+          valor: 0
+          retroalimentacion: Es mucho menos.
+        - texto: Cuando tenga tiempo.
+          valor: 0
+          retroalimentacion: La ley fija un plazo.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál de estas es una medida de seguridad técnica?
+      retroalimentacion: El cifrado es una medida técnica; la ley también pide medidas administrativas y físicas.
+      fundamento: lfpdppp-18
+      leccion_repaso: privacidad-desde-el-diseno
+      opciones:
+        - texto: Cifrar los datos almacenados.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Firmar un acuerdo de confidencialidad.
+          valor: 0
+          retroalimentacion: Esa es una medida administrativa.
+        - texto: Poner cámaras en el centro de datos.
+          valor: 0
+          retroalimentacion: Esa es una medida física.
+    - tipo: verdadero_falso
+      enunciado: Un exempleado puede divulgar los datos de clientes que conoció en su trabajo porque ya no trabaja ahí.
+      retroalimentacion: La obligación de confidencialidad continúa aun después de terminar la relación con el responsable.
+      fundamento: lfpdppp-20
+      leccion_repaso: privacidad-desde-el-diseno
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. La confidencialidad sigue vigente.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: Un banco usa un modelo de IA que rechaza créditos sin revisión humana. ¿Qué buena práctica reduce el riesgo para las personas?
+      retroalimentacion: Que una persona pueda revisar las decisiones importantes; además, la ley permite oponerse a decisiones automatizadas que afectan de forma significativa.
+      fundamento: lfpdppp-26
+      leccion_repaso: privacidad-desde-el-diseno
+      opciones:
+        - texto: Permitir que una persona revise las decisiones y explicar cuándo fueron automatizadas.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Ocultar que la decisión la tomó un algoritmo.
+          valor: 0
+          retroalimentacion: Ocultarlo impide a la persona ejercer su derecho de oposición.
+        - texto: Entrenar el modelo solo con datos de un grupo de clientes.
+          valor: 0
+          retroalimentacion: Eso aumenta el riesgo de sesgo.

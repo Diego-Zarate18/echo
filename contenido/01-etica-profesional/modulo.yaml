@@ -1,0 +1,9 @@
+titulo: Ética profesional en TI
+descripcion: Qué distingue a la ética de la moral, qué retos éticos trae la tecnología y cómo te guían los códigos de ACM e IEEE al decidir.
+publicado: true
+insignia:
+  nombre: Ética profesional
+  descripcion: Completaste el módulo «Ética profesional en TI».
+  imagen:
+    ruta: /marca/moris-principal.png
+    texto_alternativo: "Sello del módulo «Ética profesional en TI»: Moris de frente."

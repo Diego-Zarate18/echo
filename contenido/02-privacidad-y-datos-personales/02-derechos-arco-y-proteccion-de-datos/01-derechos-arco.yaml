@@ -1,0 +1,85 @@
+actividad:
+  titulo: "Actividad: derechos ARCO"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: relacion
+      enunciado: Relaciona cada situación con el derecho ARCO que se ejerce.
+      retroalimentacion: Cada letra de ARCO es un derecho distinto sobre tus datos.
+      leccion_repaso: derechos-arco
+      parejas:
+        - izquierda: Quiero saber qué datos tienen de mí
+          derecha: Acceso
+        - izquierda: Mi domicilio cambió y quiero actualizarlo
+          derecha: Rectificación
+        - izquierda: Ya no soy cliente y quiero que borren mis datos
+          derecha: Cancelación
+        - izquierda: No quiero que usen mis datos para publicidad
+          derecha: Oposición
+    - tipo: opcion_multiple
+      enunciado: ¿Cuánto tiempo tiene el responsable para responder una solicitud ARCO?
+      retroalimentacion: Tiene 20 días hábiles para responder y, si procede, 15 días hábiles más para hacerla efectiva.
+      fundamento: lfpdppp-31
+      leccion_repaso: derechos-arco
+      opciones:
+        - texto: 20 días hábiles.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: 6 meses.
+          valor: 0
+          retroalimentacion: Es mucho menos.
+        - texto: No hay plazo.
+          valor: 0
+          retroalimentacion: Sí lo hay, y está en la ley.
+    - tipo: verdadero_falso
+      enunciado: Una empresa puede cobrar una cuota fija por atender una solicitud de acceso a datos.
+      retroalimentacion: Ejercer los derechos ARCO es gratuito; solo se cobran costos de reproducción, copias o envío.
+      fundamento: lfpdppp-34
+      leccion_repaso: derechos-arco
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. El ejercicio de los derechos es gratuito.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: Un sistema rechaza solicitudes de empleo de forma automática, sin que nadie revise los casos. ¿Qué derecho puede ejercer la persona afectada?
+      retroalimentacion: El derecho de oposición incluye el tratamiento automatizado sin intervención humana que afecta de forma significativa a la persona.
+      fundamento: lfpdppp-26
+      leccion_repaso: derechos-arco
+      opciones:
+        - texto: Oposición.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Rectificación.
+          valor: 0
+          retroalimentacion: La rectificación corrige datos; aquí el problema es la decisión automática.
+        - texto: Ninguno; las decisiones automáticas no están reguladas.
+          valor: 0
+          retroalimentacion: Sí lo están, en el artículo 26.
+casos:
+  - titulo: "Caso: la solicitud olvidada"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Administras la base de datos de un gimnasio. Una exclienta escribió hace 12 días hábiles pidiendo saber
+          qué datos suyos se guardan. Nadie le ha respondido porque «el sistema no tiene un botón para eso» y
+          sus datos están repartidos en tres tablas. ¿Qué haces?
+        fundamento: lfpdppp-22
+        opciones:
+          - texto: Reúno sus datos de las tres tablas, se los entrego por el medio que indicó dentro del plazo y propongo crear una función para futuras solicitudes.
+            valor: 1
+            consecuencia: La exclienta recibe su información a tiempo y el gimnasio queda listo para la siguiente solicitud.
+            retroalimentacion: Cumples el derecho de acceso dentro de los 20 días hábiles y corriges la causa del problema.
+            fundamento: lfpdppp-31
+          - texto: Le envío solo los datos de la tabla principal, que es lo más rápido.
+            valor: 0.5
+            consecuencia: Responde a tiempo, pero ella descubre después que hay datos que no se le mostraron.
+            retroalimentacion: Respondes en plazo, pero el acceso debe abarcar todos los datos que se tienen de ella.
+            fundamento: lfpdppp-22
+          - texto: Espero a que alguien de sistemas programe el botón.
+            valor: 0
+            consecuencia: Se vence el plazo y la exclienta acude a la autoridad.
+            retroalimentacion: La falta de una función no suspende el plazo legal para responder.
+            fundamento: lfpdppp-31

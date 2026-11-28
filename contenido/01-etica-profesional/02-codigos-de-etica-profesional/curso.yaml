@@ -1,0 +1,91 @@
+titulo: Códigos de ética profesional
+descripcion: Qué piden el Código de ACM y el código de la ingeniería de software, y cómo usarlos para resolver un dilema.
+publicado: true
+examen:
+  titulo: "Examen: Códigos de ética profesional"
+  instrucciones: Responde todas las preguntas. No hay cronómetro y cada respuesta se guarda al elegirla. Apruebas con 70.
+  calificacion_minima: 70
+  minutos_espera: 20
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Qué secciones tiene el Código de Ética de ACM?
+      retroalimentacion: Principios generales, responsabilidades profesionales, liderazgo profesional y cumplimiento del código.
+      leccion_repaso: el-codigo-de-etica-de-acm
+      opciones:
+        - texto: Principios generales, responsabilidades profesionales, liderazgo y cumplimiento.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Derechos, obligaciones y sanciones penales.
+          valor: 0
+          retroalimentacion: El código no impone sanciones penales; eso lo hace la ley.
+        - texto: Solo una lista de prohibiciones.
+          valor: 0
+          retroalimentacion: No. Orienta con principios, no solo prohíbe.
+    - tipo: opcion_multiple
+      enunciado: Tu equipo entrega un sistema sin avisar que no funciona sin conexión, aunque lo sabían. ¿Qué principio de ACM se incumple?
+      retroalimentacion: El principio 1.3 pide decir con claridad lo que un sistema puede y no puede hacer.
+      fundamento: acm-1-3
+      leccion_repaso: el-codigo-de-etica-de-acm
+      opciones:
+        - texto: "1.3: ser honesto y digno de confianza."
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: "1.5: respetar el trabajo creativo."
+          valor: 0
+          retroalimentacion: Ese principio trata de derechos de autor y licencias.
+        - texto: "3.6: cuidar al modificar o retirar sistemas."
+          valor: 0
+          retroalimentacion: No se trata de retirar un sistema, sino de ocultar una limitación.
+    - tipo: verdadero_falso
+      enunciado: El principio 2.9 del Código de ACM pide avisar pronto a las personas afectadas cuando su seguridad se vulnera.
+      retroalimentacion: El 2.9 pide sistemas robusta y usablemente seguros y avisar pronto ante una vulneración.
+      fundamento: acm-2-9
+      leccion_repaso: el-codigo-de-etica-de-acm
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí lo pide.
+    - tipo: opcion_multiple
+      enunciado: Según el código de la ingeniería de software, ¿cuándo debes actuar en el mejor interés de tu cliente?
+      retroalimentacion: El principio 2 pide servir al cliente y al empleador siempre que sea congruente con el interés público.
+      fundamento: se-2-cliente
+      leccion_repaso: resolver-un-dilema-etico
+      opciones:
+        - texto: Siempre que sea congruente con el interés público.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Siempre, sin excepción.
+          valor: 0
+          retroalimentacion: No. El interés público va primero.
+        - texto: Solo si el cliente paga a tiempo.
+          valor: 0
+          retroalimentacion: El pago no cambia tus obligaciones éticas.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál es el primer paso del método para resolver un dilema ético?
+      retroalimentacion: Primero se identifica el conflicto y a los afectados; luego se verifica, se escala y se documenta.
+      leccion_repaso: resolver-un-dilema-etico
+      opciones:
+        - texto: Identificar el conflicto y a los afectados.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Documentar la decisión final.
+          valor: 0
+          retroalimentacion: Ese es el último paso.
+        - texto: Hacer lo que diga el jefe.
+          valor: 0
+          retroalimentacion: No es un paso del método; el método te ayuda a dar tu propio juicio.
+    - tipo: verdadero_falso
+      enunciado: Mantener la independencia del juicio profesional significa desobedecer a tu jefe cuando no estás de acuerdo.
+      retroalimentacion: Significa que tu firma refleja tu mejor criterio técnico y ético; se defiende con argumentos y alternativas.
+      fundamento: se-4-juicio
+      leccion_repaso: resolver-un-dilema-etico
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No se trata de desobedecer, sino de sostener tu criterio con fundamentos.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.

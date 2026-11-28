@@ -1,0 +1,84 @@
+actividad:
+  titulo: "Actividad: resolver un dilema ético"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: En el código de la ingeniería de software, ¿qué obligación va primero?
+      retroalimentacion: El principio 1, Público, va primero; servir al cliente es obligatorio mientras sea congruente con el interés público.
+      fundamento: se-1-publico
+      leccion_repaso: resolver-un-dilema-etico
+      opciones:
+        - texto: El interés público.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El interés del cliente.
+          valor: 0
+          retroalimentacion: Importa, pero solo mientras no vaya contra el interés público.
+        - texto: El interés propio.
+          valor: 0
+          retroalimentacion: No. Aprender y crecer es el último principio, no el primero.
+    - tipo: relacion
+      enunciado: Relaciona cada paso del método con lo que haces.
+      retroalimentacion: El método va de entender el conflicto a dejar constancia de la decisión.
+      leccion_repaso: resolver-un-dilema-etico
+      parejas:
+        - izquierda: Identificar
+          derecha: Reconocer el conflicto y a los afectados
+        - izquierda: Verificar
+          derecha: Contrastar con los códigos y la ley
+        - izquierda: Escalar
+          derecha: Comunicar el riesgo al líder o al cliente
+        - izquierda: Documentar
+          derecha: Registrar objeciones y la decisión final
+    - tipo: verdadero_falso
+      enunciado: Un dilema ético es una situación en la que sabes qué es lo correcto, pero no te conviene hacerlo.
+      retroalimentacion: Eso es una tentación. En un dilema chocan dos obligaciones legítimas.
+      leccion_repaso: resolver-un-dilema-etico
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. Eso es una tentación, no un dilema.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: Para oponerte a una orden que crees riesgosa, ¿qué argumento pesa más?
+      retroalimentacion: Un riesgo concreto, con fundamento y con una alternativa, pesa más que una opinión.
+      fundamento: se-4-juicio
+      leccion_repaso: resolver-un-dilema-etico
+      opciones:
+        - texto: El riesgo concreto, el principio o la ley que aplica y una alternativa viable.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Que a ti no te parece bien.
+          valor: 0
+          retroalimentacion: Una opinión sin fundamento convence poco.
+        - texto: Que otras empresas no lo hacen.
+          valor: 0
+          retroalimentacion: Lo que hagan otros no es un fundamento.
+casos:
+  - titulo: "Caso: lanzar con una falla conocida"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Faltan dos días para lanzar la aplicación de citas médicas de una clínica. En las pruebas descubres que, si
+          dos pacientes reservan al mismo tiempo, a veces los dos quedan en el mismo horario y uno no aparece en la
+          agenda del médico. Tu jefa dice que el lanzamiento no se mueve. ¿Qué haces?
+        fundamento: se-3-producto
+        opciones:
+          - texto: Documento la falla, explico a mi jefa el riesgo para los pacientes y propongo bloquear temporalmente las reservas simultáneas hasta corregirla.
+            valor: 1
+            consecuencia: Se lanza a tiempo con la protección temporal. Ningún paciente pierde su cita y la falla se corrige la semana siguiente.
+            retroalimentacion: Identificas, verificas, escalas y documentas, y además das una salida viable.
+            fundamento: se-1-publico
+          - texto: Lanzo a tiempo y corrijo la falla después, sin avisar.
+            valor: 0
+            consecuencia: En la primera semana tres pacientes llegan a una cita que no existe en la agenda del médico.
+            retroalimentacion: Ocultar una falla conocida va contra la honestidad y el interés público.
+            fundamento: acm-1-3
+          - texto: Le aviso a mi jefa por chat y acepto lo que decida.
+            valor: 0.5
+            consecuencia: Tu jefa decide lanzar igual; al menos la falla quedó registrada y se corrige pronto.
+            retroalimentacion: Escalas el riesgo, pero sin explicar el impacto ni proponer una alternativa.
+            fundamento: se-2-cliente

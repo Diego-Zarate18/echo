@@ -1,0 +1,82 @@
+actividad:
+  titulo: "Actividad: el Código de Ética de ACM"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál es la relación entre un código de ética y la ley?
+      retroalimentacion: El código complementa a la ley y orienta incluso donde la ley no llega.
+      leccion_repaso: el-codigo-de-etica-de-acm
+      opciones:
+        - texto: El código complementa a la ley.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El código sustituye a la ley.
+          valor: 0
+          retroalimentacion: No. La ley sigue siendo obligatoria.
+        - texto: No tienen ninguna relación.
+          valor: 0
+          retroalimentacion: Sí la tienen. Ambos orientan la conducta profesional.
+    - tipo: relacion
+      enunciado: Relaciona cada principio del Código de ACM con lo que pide.
+      retroalimentacion: Cada principio general orienta un tipo distinto de decisión.
+      leccion_repaso: el-codigo-de-etica-de-acm
+      parejas:
+        - izquierda: 1.2 Evitar el daño
+          derecha: Prevenir consecuencias negativas y reportar riesgos
+        - izquierda: 1.3 Ser honesto
+          derecha: Decir lo que un sistema puede y no puede hacer
+        - izquierda: 1.6 Respetar la privacidad
+          derecha: Recabar solo los datos personales necesarios
+        - izquierda: 1.7 Honrar la confidencialidad
+          derecha: Proteger la información que se te confía
+    - tipo: verdadero_falso
+      enunciado: El Código de ACM solo aplica a quienes son miembros de ACM.
+      retroalimentacion: El código se dirige a todas las personas que trabajan en computación.
+      leccion_repaso: el-codigo-de-etica-de-acm
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. Se dirige a cualquier profesional de la computación.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: Entras a revisar el servidor de un cliente sin que te lo haya autorizado, «para adelantar trabajo». ¿Qué responsabilidad incumples?
+      retroalimentacion: El principio 2.8 pide acceder a equipos y sistemas solo con autorización.
+      leccion_repaso: el-codigo-de-etica-de-acm
+      opciones:
+        - texto: Acceder a los sistemas solo con autorización.
+          valor: 1
+          retroalimentacion: Correcto. Aunque la intención sea buena, el acceso no autorizado es una falta.
+        - texto: Trabajar solo en áreas de tu competencia.
+          valor: 0
+          retroalimentacion: El problema no es tu competencia, sino que no tenías permiso.
+        - texto: Respetar los derechos de autor.
+          valor: 0
+          retroalimentacion: No se trata de derechos de autor.
+casos:
+  - titulo: "Caso: contraseñas a la vista"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Te contratan para agregar una función a la tienda en línea de un cliente. Al revisar la base de datos
+          descubres que las contraseñas de los 8 000 clientes se guardan sin cifrar. El cliente quiere su función
+          nueva esta semana y no te pidió revisar la seguridad. ¿Qué haces?
+        fundamento: acm-2-9
+        opciones:
+          - texto: Le aviso por escrito del riesgo, le propongo cifrar las contraseñas con un algoritmo adecuado y priorizarlo antes de la función nueva.
+            valor: 1
+            consecuencia: El cliente entiende el riesgo, aprueba el cambio y la función nueva sale una semana después, sobre un sistema más seguro.
+            retroalimentacion: Reportas un riesgo real y propones cómo resolverlo, aunque no estuviera en tu encargo.
+            fundamento: acm-2-9
+          - texto: Hago la función nueva y al entregarla menciono de pasada el problema.
+            valor: 0.5
+            consecuencia: El cliente no le da importancia al comentario y el riesgo sigue ahí.
+            retroalimentacion: Avisaste, pero sin la claridad que un riesgo de este tamaño exige.
+            fundamento: acm-1-2
+          - texto: No digo nada; no es parte de lo que me pidieron.
+            valor: 0
+            consecuencia: Meses después roban la base de datos y las contraseñas de los clientes quedan expuestas.
+            retroalimentacion: El código pide reportar los riesgos reales de un sistema, aunque no te lo hayan pedido.
+            fundamento: acm-1-2

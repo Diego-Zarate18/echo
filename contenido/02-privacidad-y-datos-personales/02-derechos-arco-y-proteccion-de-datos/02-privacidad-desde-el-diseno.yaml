@@ -1,0 +1,83 @@
+actividad:
+  titulo: "Actividad: privacidad desde el diseño"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Qué significa «privacidad por defecto»?
+      retroalimentacion: La opción más protectora viene activada; compartir más es decisión del usuario.
+      leccion_repaso: privacidad-desde-el-diseno
+      opciones:
+        - texto: Que la configuración más protectora es la que viene activada.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Que la app comparte todo hasta que el usuario lo desactive.
+          valor: 0
+          retroalimentacion: Es justo lo contrario.
+        - texto: Que el aviso de privacidad se muestra por defecto.
+          valor: 0
+          retroalimentacion: Mostrar el aviso es obligatorio, pero no es lo que significa el término.
+    - tipo: relacion
+      enunciado: Relaciona cada medida de seguridad con su tipo.
+      retroalimentacion: El artículo 18 pide medidas administrativas, técnicas y físicas.
+      fundamento: lfpdppp-18
+      leccion_repaso: privacidad-desde-el-diseno
+      parejas:
+        - izquierda: Cifrar la base de datos
+          derecha: Técnica
+        - izquierda: Capacitar al personal en privacidad
+          derecha: Administrativa
+        - izquierda: Cerrar con llave el cuarto de servidores
+          derecha: Física
+    - tipo: verdadero_falso
+      enunciado: Si una vulneración afecta de forma significativa a las personas, el responsable debe informarles de inmediato.
+      retroalimentacion: El artículo 19 obliga a informar de forma inmediata para que las personas puedan protegerse.
+      fundamento: lfpdppp-19
+      leccion_repaso: privacidad-desde-el-diseno
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí debe informarles, y de inmediato.
+    - tipo: opcion_multiple
+      enunciado: Quieres usar las conversaciones de soporte de tus clientes para entrenar un modelo de IA. ¿Qué debes revisar primero?
+      retroalimentacion: Entrenar un modelo es una finalidad distinta a dar soporte; debe estar en el aviso y, en su caso, contar con nuevo consentimiento.
+      fundamento: lfpdppp-11
+      leccion_repaso: privacidad-desde-el-diseno
+      opciones:
+        - texto: Si esa finalidad está en el aviso de privacidad y si hace falta un nuevo consentimiento.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Nada; los datos ya son de la empresa.
+          valor: 0
+          retroalimentacion: Los datos siguen siendo de sus titulares, y la finalidad importa.
+        - texto: Solo que el modelo sea preciso.
+          valor: 0
+          retroalimentacion: La precisión importa, pero primero está la licitud del uso de los datos.
+casos:
+  - titulo: "Caso: la filtración del viernes"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Un viernes por la tarde descubres que un respaldo de la base de datos de clientes, con nombres, correos y
+          contraseñas cifradas con un algoritmo débil, estuvo público en internet durante dos semanas. Tu jefe
+          propone borrarlo «y no hacer ruido». ¿Qué haces?
+        fundamento: lfpdppp-19
+        opciones:
+          - texto: Retiro el respaldo, documento lo ocurrido y propongo informar de inmediato a los clientes para que cambien sus contraseñas.
+            valor: 1
+            consecuencia: Los clientes cambian sus contraseñas a tiempo y la empresa refuerza el cifrado y sus controles.
+            retroalimentacion: Contienes el problema y cumples la obligación de informar de inmediato a los afectados.
+            fundamento: lfpdppp-19
+          - texto: Retiro el respaldo y obligo a todos a cambiar la contraseña en su próximo inicio de sesión, sin explicar por qué.
+            valor: 0.5
+            consecuencia: Muchos cambian su contraseña, pero quienes usaban la misma en otros sitios siguen expuestos.
+            retroalimentacion: Reduces el riesgo, pero las personas no saben que deben proteger sus otras cuentas.
+            fundamento: lfpdppp-19
+          - texto: Lo borro y no digo nada, como propone mi jefe.
+            valor: 0
+            consecuencia: Semanas después aparecen las cuentas de los clientes a la venta y la empresa pierde su confianza.
+            retroalimentacion: Ocultar una vulneración aumenta el daño y deja a las personas sin forma de defenderse.
+            fundamento: acm-2-9

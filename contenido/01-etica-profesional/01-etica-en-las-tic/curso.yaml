@@ -1,0 +1,92 @@
+titulo: Ética en las TIC
+descripcion: Qué es la ética, en qué se distingue de la moral y qué retos trae la tecnología a quien la construye.
+publicado: true
+examen:
+  titulo: "Examen: Ética en las TIC"
+  instrucciones: Responde todas las preguntas. No hay cronómetro y cada respuesta se guarda al elegirla. Apruebas con 70.
+  calificacion_minima: 70
+  minutos_espera: 20
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Qué es la moral?
+      retroalimentacion: La moral son las normas, valores y creencias que comparte una sociedad.
+      leccion_repaso: etica-moral-y-principios
+      opciones:
+        - texto: Las normas, valores y creencias que comparte una sociedad.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: La reflexión sobre por qué una acción es correcta.
+          valor: 0
+          retroalimentacion: Esa es la ética.
+        - texto: Las leyes que emite el Estado.
+          valor: 0
+          retroalimentacion: La ley es otra cosa; la moral no la emite el Estado.
+    - tipo: opcion_multiple
+      enunciado: «Evitar el daño» es un ejemplo de…
+      retroalimentacion: Un principio es una base de la que nacen reglas concretas.
+      fundamento: acm-1-2
+      leccion_repaso: etica-moral-y-principios
+      opciones:
+        - texto: Un principio.
+          valor: 1
+          retroalimentacion: Correcto. De él salen reglas como probar el software antes de entregarlo.
+        - texto: Una costumbre.
+          valor: 0
+          retroalimentacion: No es una costumbre, sino una base para decidir.
+        - texto: Una licencia de software.
+          valor: 0
+          retroalimentacion: No tiene que ver con licencias.
+    - tipo: verdadero_falso
+      enunciado: La ética en las TIC solo le corresponde a quien usa la tecnología, no a quien la desarrolla.
+      retroalimentacion: Le corresponde a los dos, pero quien desarrolla tiene una responsabilidad mayor.
+      fundamento: acm-1-1
+      leccion_repaso: etica-moral-y-principios
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. Quien desarrolla responde por lo que construye.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: Una plataforma escolar no se puede usar con teclado ni con lector de pantalla. ¿Qué principio del Código de ACM se incumple?
+      retroalimentacion: El principio 1.4 dice que no diseñar para la accesibilidad puede ser una discriminación injusta.
+      fundamento: acm-1-4
+      leccion_repaso: desafios-eticos-de-las-tic
+      opciones:
+        - texto: "1.4: ser justo y actuar para no discriminar."
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: "1.7: honrar la confidencialidad."
+          valor: 0
+          retroalimentacion: La confidencialidad trata de proteger información, no de la accesibilidad.
+        - texto: "1.5: respetar el trabajo creativo."
+          valor: 0
+          retroalimentacion: Ese principio trata de derechos de autor y licencias.
+    - tipo: verdadero_falso
+      enunciado: El sesgo algorítmico casi siempre viene de los datos con que se entrenó o probó el sistema.
+      retroalimentacion: Datos que no representan a todos los grupos producen resultados inclinados.
+      fundamento: acm-2-5
+      leccion_repaso: desafios-eticos-de-las-tic
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí, en la mayoría de los casos el origen está en los datos.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál de estas funciones es un ejemplo de diseño adictivo?
+      retroalimentacion: Las mecánicas que castigan no entrar a diario buscan capturar la atención, no ayudar a la persona.
+      fundamento: acm-1-2
+      leccion_repaso: desafios-eticos-de-las-tic
+      opciones:
+        - texto: Una racha que se pierde si no entras todos los días.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Un botón para guardar tu avance.
+          valor: 0
+          retroalimentacion: Guardar el avance ayuda a la persona; no la presiona.
+        - texto: Una página de ayuda.
+          valor: 0
+          retroalimentacion: La ayuda no busca retener la atención.
