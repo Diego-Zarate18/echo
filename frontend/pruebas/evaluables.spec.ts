@@ -105,6 +105,34 @@ test.describe("SCR-10 a SCR-13 · Actividades, casos y examen", () => {
     await revisarAccesibilidad(page);
   });
 
+  test("SCR-10 · La tarjeta envuelve el enunciado largo, también con el aviso de pendiente", async ({ page }) => {
+    await entrar(page, "a-medias");
+    await page.goto("/actividades/2");
+    const tarjeta = page.getByRole("group", { name: /Te piden un reporte/ });
+    const rotulo = tarjeta.getByText(/^Pregunta 1 de 1/);
+    const enunciado = tarjeta.getByText(/Te piden un reporte/);
+    // El enunciado se estira solo en la pantalla: la semilla y el simulador no cambian.
+    await enunciado.evaluate((nodo) => {
+      nodo.textContent = `${nodo.textContent} ${"La entrega es hoy y el equipo conoce una falla que todavía no corrige. ".repeat(4)}`;
+    });
+    const comprobar = async () => {
+      const [caja, arriba, abajo, relleno] = await Promise.all([
+        tarjeta.boundingBox(),
+        rotulo.boundingBox(),
+        enunciado.boundingBox(),
+        tarjeta.evaluate((nodo) => parseFloat(getComputedStyle(nodo).paddingTop)),
+      ]);
+      expect(relleno).toBeGreaterThanOrEqual(24);
+      expect(arriba!.y - caja!.y).toBeGreaterThanOrEqual(relleno);
+      expect(caja!.y + caja!.height - (abajo!.y + abajo!.height)).toBeGreaterThanOrEqual(relleno);
+    };
+    await comprobar();
+    await page.getByRole("button", { name: "Enviar decisión" }).click();
+    await expect(tarjeta).toHaveAccessibleDescription("Elige una respuesta para esta pregunta.");
+    await comprobar();
+    await revisarAccesibilidad(page);
+  });
+
   test("SCR-10 · Relación de columnas con listas, sin arrastrar (INV-13, DEC-71)", async ({ page }) => {
     await entrar(page, "a-medias");
     await terminarLeccion2(page);
@@ -140,6 +168,12 @@ test.describe("SCR-10 a SCR-13 · Actividades, casos y examen", () => {
     await expect(aviso).toBeFocused();
     expect(new URL(page.url()).pathname).toBe("/examenes/4/resolver");
     await revisarAccesibilidad(page);
+    // Ir a una pendiente desde el aviso deja el foco en la tarjeta de esa pregunta.
+    // El orden se mezcla: se toma la última pendiente que liste el aviso, sea cual sea su número.
+    const pendiente = aviso.getByRole("button").last();
+    const nombre = (await pendiente.innerText()).trim();
+    await pendiente.click();
+    await expect(page.getByRole("group", { name: new RegExp(`^${nombre} de 5`) })).toBeFocused();
   });
 
   test("SCR-13 · No aprobado: calificación, lecciones para repasar y sin la respuesta correcta (DEC-11)", async ({ page }) => {
