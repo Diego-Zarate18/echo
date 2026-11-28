@@ -127,7 +127,7 @@ export function ResolverExamen({ cuestionario, titulo, curso, calificacionMinima
 
   function ir(indice: number) {
     setActual(indice);
-    requestAnimationFrame(() => preguntaRef.current?.querySelector<HTMLElement>("fieldset")?.focus());
+    requestAnimationFrame(() => preguntaRef.current?.querySelector<HTMLElement>('[role="group"]')?.focus());
   }
 
   async function enviar() {

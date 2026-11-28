@@ -34,25 +34,28 @@ type PropsPregunta = {
 };
 
 /**
- * Pregunta para responder (SCR-10 y SCR-12). Opciones con radios nativos dentro de un `fieldset`; la relación de
+ * Pregunta para responder (SCR-10 y SCR-12). Opciones con radios nativos dentro de un `role="group"`; la relación de
  * columnas con una lista desplegable por fila, sin arrastrar nada (INV-13). Nunca recibe la respuesta correcta (INV-04).
+ * No es un `fieldset`: el navegador pinta la `legend` sobre su borde y la tarjeta no envolvía el enunciado.
  */
 export function Pregunta({ pregunta, numero, total, respuesta, alCambiar, pendiente = false, deshabilitada = false }: PropsPregunta) {
   const id = `pregunta-${pregunta.id}`;
   const idError = `${id}-pendiente`;
   return (
-    <fieldset
+    <div
+      role="group"
       id={id}
       tabIndex={-1}
+      aria-labelledby={`${id}-enunciado`}
       aria-describedby={pendiente ? idError : undefined}
       className={`flex flex-col gap-4 rounded-tarjeta bg-superficie-elevada p-6 shadow-relieve outline-none md:p-7 ${pendiente ? "border-[1.5px] border-estado-riesgosa" : ""}`}
     >
-      <legend className="flex flex-col gap-3">
+      <div id={`${id}-enunciado`} className="flex flex-col gap-3">
         <span className="block text-detalle font-bold text-texto-secundario">
           Pregunta {numero} de {total} · {TIPOS[pregunta.tipo]}
         </span>
         <span className="block font-titulo text-tarjeta font-extrabold text-marca-cafe">{pregunta.enunciado}</span>
-      </legend>
+      </div>
 
       {pregunta.tipo === "relacion" ? (
         <div className="flex flex-col gap-3">
@@ -126,6 +129,6 @@ export function Pregunta({ pregunta, numero, total, respuesta, alCambiar, pendie
           {pregunta.tipo === "relacion" ? "Elige una opción en cada lista." : "Elige una respuesta para esta pregunta."}
         </p>
       ) : null}
-    </fieldset>
+    </div>
   );
 }
