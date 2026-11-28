@@ -46,10 +46,14 @@ insignia:                      # obligatoria si el módulo está publicado
   nombre: Ética profesional
   descripcion: Completaste el módulo «Ética profesional en TI».
   imagen:
-    ruta: /marca/moris-principal.png
-    texto_alternativo: Sello del módulo «Ética profesional en TI».
+    ruta: /imagenes/insignias/etica-profesional.webp
+    texto_alternativo: "Insignia del módulo «Ética profesional en TI»: una balanza dentro de un medallón."
     pie: null                  # opcional
 ```
+
+- Las imágenes de las insignias van en `frontend/public/imagenes/insignias/` (`/imagenes/insignias/<nombre>.webp`):
+  el medallón obtenido del módulo (el mismo del componente `Insignia`, sin candado), WebP de 512 × 512 px y ≤ 60 KB,
+  con fondo transparente. No llevan a Moris.
 
 ## Curso: `curso.yaml`
 
@@ -100,7 +104,7 @@ Un **código de ética** reúne las normas que orientan cómo actúa una profesi
   La ruta es la de la carpeta pública del frontend y empieza con `/`.
 - Las imágenes de las secciones van en `frontend/public/imagenes/contenido/` (`/imagenes/contenido/<nombre>.webp`):
   fotografías o ilustraciones del tema, WebP o PNG de 1200 × 620 px y ≤ 200 KB, originales o con licencia CC0 /
-  dominio público. Moris es solo de la marca (interfaz y sellos de las insignias, en `/marca/`): no es imagen de contenido.
+  dominio público. Moris es solo de la marca (mascota de la interfaz, en `/marca/`): no es imagen de contenido ni de insignia.
 - Una misma ruta es la misma imagen en todo Echo: cambiar su texto alternativo lo cambia en todas partes.
 - `publicado_en` (opcional) fija la fecha de publicación; si no se pone, es la fecha en que se publica por primera vez.
   Una lección publicada después de que un alumno aprobó su curso le aparece como «nueva» (DEC-10).
