@@ -6,6 +6,8 @@ publicado: true
 
 ## Qué es un código de ética profesional
 
+![Balanza de latón sobre un escritorio, junto a una laptop cerrada.](/imagenes/contenido/principios-acm.webp)
+
 Un **código de ética** es un documento oficial que reúne los principios, valores y normas de conducta de una profesión. Sirve para orientar las decisiones de sus miembros, sobre todo cuando la respuesta correcta no es obvia.
 
 Casi todos tienen tres partes:

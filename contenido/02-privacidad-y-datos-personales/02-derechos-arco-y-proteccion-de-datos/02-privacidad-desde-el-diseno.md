@@ -35,8 +35,6 @@ Además, quienes intervienen en el tratamiento deben **guardar confidencialidad*
 
 ## Qué hacer ante una vulneración
 
-![Moris, la semilla de Echo, con cara de sorpresa.](/marca/moris-sorprendido.png "Una vulneración se informa de inmediato, no se esconde.")
-
 Una **vulneración de seguridad** es cualquier pérdida, robo, acceso o uso no autorizado de los datos. Si afecta de forma significativa los derechos de las personas, el artículo 19 obliga al responsable a **informarles de forma inmediata**, para que puedan protegerse; por ejemplo, cambiando sus contraseñas.
 
 Ocultar una vulneración no la hace desaparecer: aumenta el daño y quita a las personas la oportunidad de defenderse. El Código de ACM coincide: su principio 2.9 pide avisar pronto a los afectados.
@@ -53,7 +51,7 @@ Por eso, al construir un sistema con IA conviene que una persona pueda **revisar
 
 ## Fuentes
 
-- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 18, 19, 20 y 26. <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf>
+- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 18, 19, 20 y 26. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
 - Cavoukian, A. (2009). *Privacy by Design: The 7 Foundational Principles*. Information and Privacy Commissioner of Ontario.
-- Buolamwini, J. y Gebru, T. (2018). *Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification*. Proceedings of Machine Learning Research, 81. <https://proceedings.mlr.press/v81/buolamwini18a.html>
-- ACM Code of Ethics and Professional Conduct (2018), principio 2.9. <https://www.acm.org/code-of-ethics>
+- Buolamwini, J. y Gebru, T. (2018). *Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification*. Proceedings of Machine Learning Research, 81. https://proceedings.mlr.press/v81/buolamwini18a.html
+- ACM Code of Ethics and Professional Conduct (2018), principio 2.9. https://www.acm.org/code-of-ethics

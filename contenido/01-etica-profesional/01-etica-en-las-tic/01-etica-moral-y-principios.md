@@ -6,7 +6,7 @@ publicado: true
 
 ## Ética y moral
 
-![Moris, la semilla de Echo, con cara de curiosidad.](/marca/moris-curioso.png "Moris pregunta antes de decidir.")
+![Cuaderno abierto con notas junto a una laptop, sobre un escritorio de madera.](/imagenes/contenido/codigo-de-etica.webp)
 
 En el día a día usamos **ética** y **moral** como sinónimos, pero no son lo mismo.
 

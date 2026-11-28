@@ -1,0 +1,86 @@
+actividad:
+  titulo: "Actividad: el software como obra"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Cómo protege la ley mexicana a los programas de computación?
+      retroalimentacion: La LFDA protege los programas de computación como obras literarias, en código fuente y en código objeto.
+      fundamento: lfda-102
+      leccion_repaso: el-software-como-obra
+      opciones:
+        - texto: Como obras literarias, con derechos de autor.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Como patentes registradas ante el IMPI.
+          valor: 0
+          retroalimentacion: No. En México el código no se patenta; se protege como obra literaria.
+        - texto: No tienen protección legal.
+          valor: 0
+          retroalimentacion: Sí la tienen, en la Ley Federal del Derecho de Autor.
+    - tipo: relacion
+      enunciado: Relaciona cada elemento con lo que dice la LFDA sobre él.
+      retroalimentacion: La ley protege la expresión concreta, no la idea ni el método que hay detrás.
+      fundamento: lfda-14
+      leccion_repaso: el-software-como-obra
+      parejas:
+        - izquierda: El código fuente que escribiste
+          derecha: Protegido como expresión
+        - izquierda: El algoritmo para ordenar una lista
+          derecha: No protegido, es un método
+        - izquierda: Los íconos originales de tu app
+          derecha: Protegidos como parte de la interfaz
+        - izquierda: La idea de una app de entregas
+          derecha: No protegida, es una idea
+    - tipo: verdadero_falso
+      enunciado: Para que tu código tenga derechos de autor, primero debes registrarlo ante el INDAUTOR.
+      retroalimentacion: La protección nace cuando el código queda fijado en un medio; el registro no es obligatorio, aunque sirve como prueba.
+      fundamento: lfda-5
+      leccion_repaso: el-software-como-obra
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. El derecho existe sin registro.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: ¿Qué ventaja da inscribir un programa en el Registro Público del Derecho de Autor?
+      retroalimentacion: La inscripción da fecha cierta y hace presumir ciertos los datos inscritos, como la autoría, salvo prueba en contrario.
+      fundamento: lfda-168
+      leccion_repaso: el-software-como-obra
+      opciones:
+        - texto: Una prueba de autoría con fecha cierta ante una disputa.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El derecho de autor, que sin registro no existe.
+          valor: 0
+          retroalimentacion: El derecho existe desde que el código se fija; el registro es una prueba.
+        - texto: Una patente sobre el algoritmo.
+          valor: 0
+          retroalimentacion: Los algoritmos no se protegen por derecho de autor, y el INDAUTOR no otorga patentes.
+casos:
+  - titulo: "Caso: la app parecida"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Tu equipo quiere hacer una app para reservar canchas deportivas, parecida a una que ya existe. Un compañero
+          encontró en internet el repositorio de esa app, sin licencia, y propone copiar sus módulos de reservas
+          «para avanzar más rápido». ¿Qué haces?
+        fundamento: lfda-14
+        opciones:
+          - texto: Propongo programar nuestros propios módulos desde cero; la idea de la app es libre, pero su código no.
+            valor: 1
+            consecuencia: El equipo tarda un poco más, pero el código es suyo y puede publicarlo y venderlo sin riesgo.
+            retroalimentacion: Separas la idea, que es libre, de la expresión, que tiene autor.
+            fundamento: lfda-14
+          - texto: Copiamos los módulos y les cambiamos los nombres de las variables.
+            valor: 0
+            consecuencia: El autor original reconoce su estructura y les exige retirar la app.
+            retroalimentacion: Renombrar variables no cambia que el código copiado sea la expresión de otra persona.
+            fundamento: lfda-102
+          - texto: Copiamos solo lo indispensable y escribimos el resto nosotros.
+            valor: 0.5
+            consecuencia: La app sale, pero una parte del código sigue siendo ajena y sin autorización.
+            retroalimentacion: Reduces el problema, pero copiar sin permiso sigue siendo una infracción, aunque sea una parte.
+            fundamento: lfda-106

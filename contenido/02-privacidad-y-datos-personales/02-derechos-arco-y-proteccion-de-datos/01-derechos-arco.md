@@ -6,6 +6,8 @@ publicado: true
 
 ## Qué son los derechos ARCO
 
+![Mano tachando una línea en un cuaderno abierto, con una planta al fondo.](/imagenes/contenido/cancelacion-datos.webp)
+
 La LFPDPPP le da a cada persona cuatro derechos sobre sus datos personales. Sus iniciales forman la palabra **ARCO**:
 
 | Derecho | Qué permite |
@@ -55,4 +57,4 @@ Un sistema que cumple con ARCO necesita, desde el diseño:
 
 ## Fuentes
 
-- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 21 a 26, 28, 31, 33 y 34. <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf>
+- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 21 a 26, 28, 31, 33 y 34. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf

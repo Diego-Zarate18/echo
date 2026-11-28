@@ -1,0 +1,92 @@
+titulo: Licencias y propiedad industrial
+descripcion: Cómo se usa y se comparte el software con licencias, y qué protege la propiedad industrial en una aplicación.
+publicado: true
+examen:
+  titulo: "Examen: Licencias y propiedad industrial"
+  instrucciones: Responde todas las preguntas. No hay cronómetro y cada respuesta se guarda al elegirla. Apruebas con 70.
+  calificacion_minima: 70
+  minutos_espera: 20
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Qué hace el autor de un programa al publicarlo con una licencia de código abierto?
+      retroalimentacion: El autor ejerce su derecho patrimonial para fijar las condiciones con las que otros pueden usar el código.
+      fundamento: lfda-24
+      leccion_repaso: licencias-y-codigo-abierto
+      opciones:
+        - texto: Usa sus derechos para fijar las condiciones de uso.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Renuncia a todos sus derechos.
+          valor: 0
+          retroalimentacion: No. Sus derechos siguen existiendo.
+        - texto: Transfiere el código al gobierno.
+          valor: 0
+          retroalimentacion: El código abierto no pasa al gobierno.
+    - tipo: verdadero_falso
+      enunciado: Si un repositorio público no tiene licencia, puedes copiar su código libremente.
+      retroalimentacion: Sin licencia, los derechos siguen siendo del autor; el código no es libre aunque sea público.
+      fundamento: lfda-106
+      leccion_repaso: licencias-y-codigo-abierto
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. Que sea visible no significa que sea libre.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: ¿Qué exigen siempre licencias como GPL y MIT a quien modifica el código?
+      retroalimentacion: Ambas exigen conservar el aviso de derecho de autor original.
+      fundamento: lfda-21
+      leccion_repaso: licencias-y-codigo-abierto
+      opciones:
+        - texto: Conservar el aviso de derecho de autor original.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Pagar una cuota al autor.
+          valor: 0
+          retroalimentacion: Estas licencias no cobran por usar el código.
+        - texto: Registrar el código ante el INDAUTOR.
+          valor: 0
+          retroalimentacion: El registro no es una condición de estas licencias.
+    - tipo: opcion_multiple
+      enunciado: ¿Qué protege la propiedad industrial en una aplicación?
+      retroalimentacion: La LFPPI protege la marca, los secretos de negocio y las soluciones técnicas; el código lo protege el derecho de autor.
+      leccion_repaso: propiedad-industrial-en-el-software
+      opciones:
+        - texto: La marca, los secretos de negocio y las soluciones técnicas.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El código fuente.
+          valor: 0
+          retroalimentacion: El código fuente lo protege la Ley Federal del Derecho de Autor.
+        - texto: Los datos personales de los usuarios.
+          valor: 0
+          retroalimentacion: Eso lo protege la ley de datos personales.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuánto dura una patente en México?
+      retroalimentacion: La patente dura veinte años improrrogables desde que se presenta la solicitud.
+      fundamento: lfppi-53
+      leccion_repaso: propiedad-industrial-en-el-software
+      opciones:
+        - texto: Veinte años improrrogables.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Diez años renovables.
+          valor: 0
+          retroalimentacion: Esa es la vigencia de una marca.
+        - texto: La vida del inventor y cien años más.
+          valor: 0
+          retroalimentacion: Esa es la vigencia de los derechos patrimoniales de autor.
+    - tipo: verdadero_falso
+      enunciado: Para que la ley proteja un secreto industrial, la empresa debe tomar medidas para guardarlo en confidencialidad.
+      retroalimentacion: Un secreto industrial debe guardarse en confidencialidad, dar una ventaja competitiva y protegerse con medios suficientes.
+      fundamento: lfppi-163
+      leccion_repaso: propiedad-industrial-en-el-software
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí debe hacerlo; si no lo protege, deja de ser secreto.

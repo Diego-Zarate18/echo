@@ -48,4 +48,4 @@ Dos reglas más:
 
 ## Fuentes
 
-- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 7, 8, 11, 15 y 16. <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf>
+- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 7, 8, 11, 15 y 16. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
