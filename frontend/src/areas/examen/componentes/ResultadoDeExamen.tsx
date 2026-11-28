@@ -75,7 +75,7 @@ export function ResultadoDeExamen({ datos }: { datos: DatosResultado }) {
             alt={datos.insigniaNueva.imagen.textoAlternativo}
             width={120}
             height={120}
-            className="size-[120px] shrink-0 rounded-full bg-superficie-hundida object-contain motion-safe:animate-[encender_500ms_var(--ease-llegada)_both]"
+            className="size-[120px] shrink-0 motion-safe:animate-[encender_500ms_var(--ease-llegada)_both]"
           />
           <div className="flex flex-col gap-2">
             <p className="font-titulo text-detalle font-bold text-marca-bosque">Insignia nueva</p>
