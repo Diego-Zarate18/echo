@@ -3,9 +3,11 @@ import { Boton } from "@/componentes/ui/Boton";
 import { BarraProgreso } from "@/componentes/ui/BarraProgreso";
 import { Estado } from "@/componentes/ui/Estado";
 import { Insignia } from "@/componentes/ui/Insignia";
-import { IconoCandado } from "@/componentes/ui/iconos/iconos";
+import { Pastilla } from "@/componentes/ui/Pastilla";
+import { IconoCandado, IconoReloj } from "@/componentes/ui/iconos/iconos";
 import { formatearFecha, formatearPorcentaje } from "@/lib/fechas";
 import { cargarModulo, type ResumenModulo } from "../datos/modulos";
+import type { ModuloProximo } from "../datos/proximos";
 
 /** «Te faltan 2 cursos para la insignia». Lee el detalle del módulo; si falla, queda el porcentaje. */
 async function CursosPendientes({ modulo }: { modulo: ResumenModulo }) {
@@ -101,6 +103,34 @@ export function TarjetaModulo({ modulo, modulos }: PropsTarjetaModulo) {
           </Boton>
         </div>
       )}
+    </article>
+  );
+}
+
+/**
+ * Tarjeta de un módulo que aún no se publica (DEC-121): la variante bloqueada con la pastilla «Próximamente». Es solo
+ * informativa: sin enlace, sin porcentaje y sin requisito, así que no recibe el foco.
+ */
+export function TarjetaModuloProximo({ modulo }: { modulo: ModuloProximo }) {
+  const idTitulo = `modulo-proximo-${modulo.orden}`;
+  return (
+    <article
+      aria-labelledby={idTitulo}
+      className="flex flex-col gap-5 rounded-tarjeta bg-superficie-hundida px-6 py-7 shadow-hundido md:flex-row md:items-center md:gap-7 md:py-[28.75px] md:pr-[60px] md:pl-8"
+    >
+      <Insignia orden={modulo.orden} obtenida={false} />
+      <div className="flex min-w-0 flex-1 flex-col gap-1.5">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <p className="text-detalle font-bold text-texto-secundario">Módulo {modulo.orden}</p>
+          <Pastilla tono="tenue" icono={<IconoReloj className="size-4" />}>
+            Próximamente
+          </Pastilla>
+        </div>
+        <h3 id={idTitulo} className="font-titulo text-[1.625rem] leading-[1.2] font-extrabold tracking-[-0.006em] text-marca-cafe">
+          {modulo.titulo}
+        </h3>
+        <p className="text-base text-texto-secundario">{modulo.descripcion}</p>
+      </div>
     </article>
   );
 }

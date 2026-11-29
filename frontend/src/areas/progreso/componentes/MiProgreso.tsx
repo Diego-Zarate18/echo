@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { modulosProximos } from "@/areas/contenido/datos/proximos";
 import { ErrorDePantalla } from "@/componentes/estructura/ErrorDePantalla";
 import { BarraProgreso } from "@/componentes/ui/BarraProgreso";
 import { Estado } from "@/componentes/ui/Estado";
@@ -139,6 +140,14 @@ export async function MiProgreso() {
               </li>
             );
           })}
+          {/* Módulos aún sin publicar (DEC-121): solo se anuncian; no entran en «x de y obtenidas» ni en el avance. */}
+          {modulosProximos(modulos.map((_, i) => i + 1)).map((modulo) => (
+            <li key={`proximo-${modulo.orden}`} className="flex flex-col items-center gap-2 text-center">
+              <Insignia orden={modulo.orden} obtenida={false} tamano={96} />
+              <span className="font-titulo text-detalle font-bold text-marca-cafe">{modulo.titulo}</span>
+              <span className="text-nota text-texto-secundario">Próximamente</span>
+            </li>
+          ))}
         </ul>
       </section>
     </>

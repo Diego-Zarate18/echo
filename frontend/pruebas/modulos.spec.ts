@@ -62,6 +62,19 @@ test.describe("SCR-06 · Módulos (inicio) y buscador", () => {
     // Un módulo bloqueado no se abre: sin enlace ni botón.
     await expect(segundo.getByRole("link")).toHaveCount(0);
 
+    // Los módulos 4 y 5 aún no existen (DEC-121): se anuncian sin enlace, avance ni requisito.
+    for (const [orden, nombre] of [
+      [4, "Seguridad y ética de los datos"],
+      [5, "Tecnología, sociedad y accesibilidad"],
+    ] as const) {
+      const proximo = tarjeta(page, nombre);
+      await expect(proximo.getByText(`Módulo ${orden}`)).toBeVisible();
+      await expect(proximo.getByText("Próximamente")).toBeVisible();
+      await expect(proximo.getByRole("link")).toHaveCount(0);
+      await expect(proximo.getByRole("progressbar")).toHaveCount(0);
+      await expect(proximo.getByText(/Completa el módulo/)).toHaveCount(0);
+    }
+
     await revisarAccesibilidad(page);
   });
 

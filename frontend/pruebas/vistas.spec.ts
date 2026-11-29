@@ -66,6 +66,11 @@ test.describe("SCR-09 a SCR-16 y aviso de sesión", () => {
     await expect(page).toHaveTitle("Mi progreso · Echo");
     await expect(titulo1(page)).toHaveText("Mi progreso");
     await expect(page.getByRole("heading", { name: "Insignias" })).toBeVisible();
+    // Los módulos 4 y 5 se anuncian (DEC-121), pero solo cuentan las insignias que se pueden obtener.
+    const insignias = page.locator('section[aria-labelledby="titulo-insignias"]');
+    await expect(insignias.getByText("0 de 2 obtenidas")).toBeVisible();
+    await expect(insignias.getByRole("listitem")).toHaveCount(4);
+    await expect(insignias.getByText("Próximamente")).toHaveCount(2);
     await revisarAccesibilidad(page);
   });
 
