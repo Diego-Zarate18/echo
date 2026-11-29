@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { parse } from 'yaml';
+import { analizarMarkdown, ErrorDeMarkdown } from './markdown';
 import type {
   Contenido,
   Cuestionario,
@@ -302,7 +303,11 @@ export class Lector {
       ['titulo', 'resumen', 'publicado', 'publicado_en'],
       donde,
     );
-    const secciones = this.secciones(texto.slice(encabezado[0].length), donde);
+    const secciones = this.secciones(
+      texto.slice(encabezado[0].length),
+      donde,
+      encabezado[0].split('\n').length,
+    );
 
     let actividad: Cuestionario | null = null;
     let casos: Cuestionario[] = [];
@@ -357,13 +362,21 @@ export class Lector {
     };
   }
 
-  /** Cada «## Título» empieza una sección; si su primera línea es una imagen Markdown, esa es su imagen. */
-  private secciones(cuerpo: string, donde: string): Seccion[] {
+  /**
+   * Cada «## Título» empieza una sección; si su primera línea es una imagen Markdown, esa es su imagen. El resto debe
+   * estar en el subconjunto que dibuja la app (markdown.ts). `primera` es la línea del archivo donde empieza `cuerpo`.
+   */
+  private secciones(cuerpo: string, donde: string, primera: number): Seccion[] {
     const lineas = cuerpo.split('\n');
-    const secciones: { titulo: string; lineas: string[] }[] = [];
-    for (const linea of lineas) {
+    const secciones: { titulo: string; linea: number; lineas: string[] }[] = [];
+    for (const [indice, linea] of lineas.entries()) {
       const titulo = /^## (.+)$/.exec(linea);
-      if (titulo) secciones.push({ titulo: titulo[1].trim(), lineas: [] });
+      if (titulo)
+        secciones.push({
+          titulo: titulo[1].trim(),
+          linea: primera + indice,
+          lineas: [],
+        });
       else if (secciones.length > 0) secciones.at(-1)!.lineas.push(linea);
       else if (linea.trim() !== '') {
         this.problema(
@@ -391,11 +404,23 @@ export class Lector {
         };
         lineasCuerpo.shift();
       }
-      return {
-        titulo: s.titulo,
-        cuerpo: lineasCuerpo.join('\n').trim(),
-        imagen,
-      };
+      // Líneas que trim() quita al inicio: para dar la línea del archivo.
+      let saltadas = s.lineas.length - lineasCuerpo.length;
+      while (lineasCuerpo.length && lineasCuerpo[0].trim() === '') {
+        lineasCuerpo.shift();
+        saltadas++;
+      }
+      const texto = lineasCuerpo.join('\n').trim();
+      try {
+        analizarMarkdown(texto);
+      } catch (error) {
+        if (!(error instanceof ErrorDeMarkdown)) throw error;
+        this.problema(
+          donde,
+          `sección «${s.titulo}», línea ${s.linea + saltadas + error.linea}: ${error.motivo} (la app no lo puede dibujar)`,
+        );
+      }
+      return { titulo: s.titulo, cuerpo: texto, imagen };
     });
   }
 

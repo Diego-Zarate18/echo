@@ -6,6 +6,9 @@
  * Lo que no reconoce lanza un `ErrorDeMarkdown` con su número de línea, para que la compilación falle y nada se pierda
  * en silencio. Para ampliarlo (por ejemplo, imágenes en las lecciones) se agrega un tipo de bloque o de texto aquí y su
  * dibujo en renderizar.tsx.
+ *
+ * El cargador de contenido tiene una COPIA de estas reglas (backend/src/procesos/carga-contenido/markdown.ts) para
+ * rechazar una lección que aquí no se podría dibujar: si cambias el subconjunto, cambia las dos.
  */
 
 export type Texto =
