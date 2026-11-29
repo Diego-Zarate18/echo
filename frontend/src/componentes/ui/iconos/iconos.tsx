@@ -386,6 +386,42 @@ export function IconoBuscar(props: PropsIcono) {
   );
 }
 
+/** «<©>», derechos de autor entre corchetes de código: sello del módulo 3 (Figma 100:3841). */
+export function IconoCodigoDerechosDeAutor(props: PropsIcono) {
+  return (
+    <Icono lienzo={28.8} {...props}>
+      <path d="M8.4 9.6L3.6 14.4L8.4 19.2" />
+      <path d="M20.4 9.6L25.2 14.4L20.4 19.2" />
+      <path d="M19.2 14.4C19.2 17.051 17.051 19.2 14.4 19.2C11.749 19.2 9.6 17.051 9.6 14.4C9.6 11.749 11.749 9.6 14.4 9.6C17.051 9.6 19.2 11.749 19.2 14.4Z" />
+      <path d="M16.32 12.72C15.9863 12.3796 15.5588 12.1462 15.0919 12.0497C14.6251 11.9532 14.1401 11.9979 13.6987 12.1781C13.2574 12.3584 12.8797 12.6659 12.6139 13.0616C12.348 13.4574 12.2061 13.9233 12.2061 14.4C12.2061 14.8767 12.348 15.3426 12.6139 15.7384C12.8797 16.1341 13.2574 16.4416 13.6987 16.6219C14.1401 16.8021 14.6251 16.8468 15.0919 16.7503C15.5588 16.6538 15.9863 16.4204 16.32 16.08" />
+    </Icono>
+  );
+}
+
+/** Escudo con candado: sello del módulo 4 (Figma 100:3849). */
+export function IconoEscudoCandado(props: PropsIcono) {
+  return (
+    <Icono lienzo={28.8} {...props}>
+      <path d="M14.4 3.6L22.8 7.2V13.8C22.8 19.32 19.2 23.16 14.4 25.2C9.6 23.16 6 19.32 6 13.8V7.2L14.4 3.6Z" />
+      <path d="M12 13.2H16.8C17.4627 13.2 18 13.7373 18 14.4V18C18 18.6627 17.4627 19.2 16.8 19.2H12C11.3373 19.2 10.8 18.6627 10.8 18V14.4C10.8 13.7373 11.3373 13.2 12 13.2Z" />
+      <path d="M12.24 13.2V11.52C12.24 10.9471 12.4676 10.3977 12.8727 9.9927C13.2777 9.5876 13.8271 9.36 14.4 9.36C14.9729 9.36 15.5223 9.5876 15.9274 9.9927C16.3324 10.3977 16.56 10.9471 16.56 11.52V13.2" />
+    </Icono>
+  );
+}
+
+/** Figura de accesibilidad en un círculo: sello del módulo 5 (Figma 100:3856). */
+export function IconoFiguraAccesible(props: PropsIcono) {
+  return (
+    <Icono lienzo={28.8} {...props}>
+      <path d="M25.8 14.4C25.8 20.696 20.696 25.8 14.4 25.8C8.104 25.8 3 20.696 3 14.4C3 8.104 8.104 3 14.4 3C20.696 3 25.8 8.104 25.8 14.4Z" />
+      <path d="M15.96 8.4C15.96 9.2616 15.2616 9.96 14.4 9.96C13.5384 9.96 12.84 9.2616 12.84 8.4C12.84 7.5384 13.5384 6.84 14.4 6.84C15.2616 6.84 15.96 7.5384 15.96 8.4Z" />
+      <path d="M9 11.52L14.4 12.72L19.8 11.52" />
+      <path d="M14.4 12.72V16.56L11.52 21.36" />
+      <path d="M14.4 16.56L17.28 21.36" />
+    </Icono>
+  );
+}
+
 /** Base de datos con candado: sello del módulo de privacidad y datos personales. */
 export function IconoBaseDeDatos(props: PropsIcono) {
   return (

@@ -4,6 +4,9 @@
 # - Código de Ética y Práctica Profesional de la Ingeniería de Software (ACM/IEEE-CS), versión 5.2.
 # - Ley Federal de Protección de Datos Personales en Posesión de los Particulares, DOF 20-03-2025,
 #   última reforma DOF 14-11-2025 (texto vigente de la Cámara de Diputados).
+# - Ley Federal del Derecho de Autor, última reforma DOF 14-05-2026 (texto vigente de la Cámara de Diputados).
+# - Ley Federal de Protección a la Propiedad Industrial, DOF 01-07-2020, última reforma DOF 13-11-2026
+#   (texto vigente de la Cámara de Diputados).
 
 # --- Código de Ética y Conducta Profesional de ACM (2018) ---
 - clave: acm-1-1
@@ -208,3 +211,127 @@
   articulo: Artículo 34
   descripcion: El ejercicio de los derechos ARCO es gratuito; solo se pueden cobrar los costos de reproducción, copias o envío.
   referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+
+# --- Ley Federal del Derecho de Autor ---
+- clave: lfda-5
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 5
+  descripcion: La protección nace desde que la obra se fija en un soporte material; no requiere registro ni documento de ninguna especie.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-13
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 13, fracción XI
+  descripcion: Los programas de cómputo son una de las ramas de obras protegidas por el derecho de autor.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-14
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 14, fracción I
+  descripcion: No son objeto de protección las ideas en sí mismas, las fórmulas, soluciones, métodos, sistemas, procesos ni invenciones.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-19
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 19
+  descripcion: "Los derechos morales están unidos al autor: no se pueden ceder, renunciar ni embargar, y no prescriben."
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-21
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 21
+  descripcion: "Derechos morales: divulgar o no la obra, exigir el reconocimiento de la autoría y oponerse a modificaciones que dañen la obra o la reputación del autor, entre otros."
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-24
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 24
+  descripcion: El derecho patrimonial permite explotar la obra de forma exclusiva o autorizar a otros a explotarla.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-29
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 29
+  descripcion: Los derechos patrimoniales duran la vida del autor y cien años más después de su muerte; luego la obra pasa al dominio público.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-101
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 101
+  descripcion: Programa de computación es la expresión original, en cualquier forma, lenguaje o código, de un conjunto de instrucciones para que un equipo realice una tarea.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-102
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 102
+  descripcion: Los programas de computación se protegen igual que las obras literarias, tanto en código fuente como en código objeto.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-103
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 103
+  descripcion: Salvo pacto en contrario, los derechos patrimoniales de un programa creado por empleados en sus funciones o por instrucciones del empleador corresponden a este.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-106
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 106
+  descripcion: El derecho patrimonial sobre un programa incluye autorizar o prohibir su reproducción, adaptación, distribución, descompilación y comunicación pública.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-162
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 162
+  descripcion: El Registro Público del Derecho de Autor da seguridad jurídica, pero las obras quedan protegidas aunque no se registren.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- clave: lfda-168
+  tipo: ley
+  nombre: Ley Federal del Derecho de Autor
+  articulo: Artículo 168
+  descripcion: Las inscripciones en el Registro Público del Derecho de Autor hacen presumir ciertos los hechos y actos que constan en ellas, salvo prueba en contrario.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+
+# --- Ley Federal de Protección a la Propiedad Industrial ---
+- clave: lfppi-45
+  tipo: ley
+  nombre: Ley Federal de Protección a la Propiedad Industrial
+  articulo: Artículo 45
+  descripcion: Define la novedad, la actividad inventiva y la aplicación industrial que debe tener una invención para patentarse.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf
+- clave: lfppi-47
+  tipo: ley
+  nombre: Ley Federal de Protección a la Propiedad Industrial
+  articulo: Artículo 47, fracción V
+  descripcion: Los programas de computación, reclamados como tales o en sí mismos, no se consideran invenciones.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf
+- clave: lfppi-53
+  tipo: ley
+  nombre: Ley Federal de Protección a la Propiedad Industrial
+  articulo: Artículo 53
+  descripcion: La patente dura veinte años improrrogables, contados desde la presentación de la solicitud.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf
+- clave: lfppi-78
+  tipo: ley
+  nombre: Ley Federal de Protección a la Propiedad Industrial
+  articulo: Artículo 78
+  descripcion: El registro de un diseño industrial dura cinco años, renovables por periodos iguales hasta un máximo de veinticinco.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf
+- clave: lfppi-163
+  tipo: ley
+  nombre: Ley Federal de Protección a la Propiedad Industrial
+  articulo: Artículo 163
+  descripcion: Secreto industrial es la información de aplicación industrial o comercial que se guarda en confidencialidad, da una ventaja competitiva y se protege con medios suficientes.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf
+- clave: lfppi-172
+  tipo: ley
+  nombre: Ley Federal de Protección a la Propiedad Industrial
+  articulo: Artículo 172
+  descripcion: Pueden constituir una marca las denominaciones, letras, números, elementos figurativos, combinaciones de colores, sonidos y otros signos distintivos.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf
+- clave: lfppi-178
+  tipo: ley
+  nombre: Ley Federal de Protección a la Propiedad Industrial
+  articulo: Artículo 178
+  descripcion: El registro de una marca dura diez años desde su otorgamiento y se puede renovar por periodos iguales.
+  referencia: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf

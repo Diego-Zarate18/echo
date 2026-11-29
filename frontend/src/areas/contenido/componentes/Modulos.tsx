@@ -4,9 +4,10 @@ import { mensajeDeError } from "@/lib/api/mensajes";
 import { apiServidor } from "@/lib/api/servidor";
 import { obtenerSesion } from "@/lib/sesion";
 import { cargarModulos } from "../datos/modulos";
+import { modulosProximos } from "../datos/proximos";
 import { Portada } from "./Portada";
 import { ResultadosBusqueda } from "./ResultadosBusqueda";
-import { TarjetaModulo } from "./TarjetaModulo";
+import { TarjetaModulo, TarjetaModuloProximo } from "./TarjetaModulo";
 
 type Consulta = { [llave: string]: string | string[] | undefined };
 
@@ -95,6 +96,11 @@ export async function Modulos({ searchParams }: { searchParams: Promise<Consulta
             {lista.map((modulo) => (
               <li key={modulo.slug}>
                 <TarjetaModulo modulo={modulo} modulos={lista} />
+              </li>
+            ))}
+            {modulosProximos(lista.map((m) => m.orden)).map((modulo) => (
+              <li key={`proximo-${modulo.orden}`}>
+                <TarjetaModuloProximo modulo={modulo} />
               </li>
             ))}
           </ul>

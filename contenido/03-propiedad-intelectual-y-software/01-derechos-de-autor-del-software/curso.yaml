@@ -1,0 +1,92 @@
+titulo: Derechos de autor del software
+descripcion: Qué protege la Ley Federal del Derecho de Autor en un programa y qué derechos tiene quien lo escribe.
+publicado: true
+examen:
+  titulo: "Examen: Derechos de autor del software"
+  instrucciones: Responde todas las preguntas. No hay cronómetro y cada respuesta se guarda al elegirla. Apruebas con 70.
+  calificacion_minima: 70
+  minutos_espera: 20
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: ¿Qué institución administra la Ley Federal del Derecho de Autor?
+      retroalimentacion: La LFDA la administra el Instituto Nacional del Derecho de Autor (INDAUTOR).
+      leccion_repaso: el-software-como-obra
+      opciones:
+        - texto: El INDAUTOR.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El IMPI.
+          valor: 0
+          retroalimentacion: El IMPI administra la Ley Federal de Protección a la Propiedad Industrial.
+        - texto: La Secretaría Anticorrupción y Buen Gobierno.
+          valor: 0
+          retroalimentacion: Esa secretaría vigila la ley de datos personales, no la de derecho de autor.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuál de estos elementos de un programa NO protege el derecho de autor?
+      retroalimentacion: La LFDA no protege las ideas, fórmulas ni métodos, como un algoritmo; protege su expresión concreta.
+      fundamento: lfda-14
+      leccion_repaso: el-software-como-obra
+      opciones:
+        - texto: El algoritmo para comprimir un archivo.
+          valor: 1
+          retroalimentacion: Correcto. Es un método abstracto.
+        - texto: El código fuente.
+          valor: 0
+          retroalimentacion: El código fuente sí está protegido.
+        - texto: El manual de usuario.
+          valor: 0
+          retroalimentacion: La documentación sí está protegida.
+    - tipo: verdadero_falso
+      enunciado: El derecho de autor sobre tu código nace en el momento en que lo escribes y lo guardas.
+      retroalimentacion: La protección nace cuando la obra se fija en un soporte, sin necesidad de registro.
+      fundamento: lfda-5
+      leccion_repaso: el-software-como-obra
+      opciones:
+        - texto: Verdadero
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Falso
+          valor: 0
+          retroalimentacion: Sí nace en ese momento; el registro solo sirve como prueba.
+    - tipo: opcion_multiple
+      enunciado: ¿Qué característica tienen los derechos morales?
+      retroalimentacion: Los derechos morales están unidos al autor; no se pueden ceder, renunciar ni embargar, y no prescriben.
+      fundamento: lfda-19
+      leccion_repaso: derechos-morales-y-patrimoniales
+      opciones:
+        - texto: No se pueden vender ni se pierden con el tiempo.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Duran la vida del autor y cien años más.
+          valor: 0
+          retroalimentacion: Eso describe a los derechos patrimoniales.
+        - texto: Se transfieren con el contrato de trabajo.
+          valor: 0
+          retroalimentacion: Lo que se puede transferir son los patrimoniales.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuánto duran los derechos patrimoniales sobre una obra?
+      retroalimentacion: Duran la vida del autor y cien años después de su muerte; luego la obra pasa al dominio público.
+      fundamento: lfda-29
+      leccion_repaso: derechos-morales-y-patrimoniales
+      opciones:
+        - texto: La vida del autor y cien años más.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Para siempre.
+          valor: 0
+          retroalimentacion: Eso aplica a los derechos morales.
+        - texto: Diez años renovables.
+          valor: 0
+          retroalimentacion: Esa es la vigencia de una marca registrada.
+    - tipo: verdadero_falso
+      enunciado: Una licencia de código abierto como MIT permite borrar el aviso de derecho de autor original si modificas el código.
+      retroalimentacion: Las licencias de código abierto permiten modificar el software, pero siempre exigen conservar el aviso de derecho de autor original.
+      fundamento: lfda-21
+      leccion_repaso: derechos-morales-y-patrimoniales
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. La paternidad del autor original siempre se respeta.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.

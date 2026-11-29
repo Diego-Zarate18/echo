@@ -1,0 +1,82 @@
+actividad:
+  titulo: "Actividad: licencias y código abierto"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: opcion_multiple
+      enunciado: Compraste un editor de imágenes. ¿Qué adquiriste en realidad?
+      retroalimentacion: Al comprar un programa obtienes una licencia de uso, un permiso limitado de quien tiene los derechos patrimoniales.
+      fundamento: lfda-24
+      leccion_repaso: licencias-y-codigo-abierto
+      opciones:
+        - texto: Una licencia de uso.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Los derechos de autor del programa.
+          valor: 0
+          retroalimentacion: Los derechos siguen siendo de su titular.
+        - texto: El código fuente para modificarlo.
+          valor: 0
+          retroalimentacion: Solo si la licencia lo permite, y en los programas comerciales casi nunca lo hace.
+    - tipo: verdadero_falso
+      enunciado: En el software libre el autor renuncia a todos sus derechos de autor.
+      retroalimentacion: El autor conserva sus derechos y los usa, mediante la licencia, para fijar las condiciones de uso.
+      leccion_repaso: licencias-y-codigo-abierto
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. La licencia es justamente el ejercicio de sus derechos.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: relacion
+      enunciado: Relaciona cada situación con lo que significa para quien reutiliza el código.
+      retroalimentacion: Antes de copiar, revisa la licencia y cumple lo que exige.
+      leccion_repaso: licencias-y-codigo-abierto
+      parejas:
+        - izquierda: Repositorio sin licencia
+          derecha: El código no es libre
+        - izquierda: Biblioteca con licencia MIT
+          derecha: Puedes usarla si conservas el aviso de autor
+        - izquierda: Programa con licencia GPL que modificas y distribuyes
+          derecha: Tu versión también debe ser abierta
+        - izquierda: Código fuente público
+          derecha: La comunidad puede auditarlo
+    - tipo: opcion_multiple
+      enunciado: ¿Por qué el código abierto se relaciona con el derecho a la información?
+      retroalimentacion: Con el código disponible, la comunidad puede auditarlo en busca de vulnerabilidades, sesgos o puertas traseras.
+      leccion_repaso: licencias-y-codigo-abierto
+      opciones:
+        - texto: Porque permite auditar el software en busca de vulnerabilidades, sesgos o puertas traseras.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Porque obliga a dar el software gratis.
+          valor: 0
+          retroalimentacion: El código abierto puede venderse; lo que importa es que el código se pueda revisar.
+        - texto: Porque elimina los derechos de autor.
+          valor: 0
+          retroalimentacion: Los derechos de autor siguen existiendo.
+casos:
+  - titulo: "Caso: la biblioteca perfecta"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Tu equipo desarrolla una app que la empresa venderá. Encuentras una biblioteca con licencia GPL que resuelve
+          justo el módulo de reportes. La empresa no quiere publicar el código de su app. ¿Qué haces?
+        fundamento: lfda-106
+        opciones:
+          - texto: Explico que la GPL obliga a abrir el código de lo que distribuimos con ella y propongo buscar una biblioteca con otra licencia o escribir el módulo nosotros.
+            valor: 1
+            consecuencia: El equipo usa una biblioteca con licencia MIT, conserva su aviso de autor y la app sale sin conflictos.
+            retroalimentacion: Revisas qué exige la licencia antes de usarla y cumples con ella.
+            fundamento: lfda-106
+          - texto: La uso y no menciono la licencia; nadie lo va a notar.
+            valor: 0
+            consecuencia: Un usuario descubre la biblioteca en la app y la empresa enfrenta un reclamo por incumplir la licencia.
+            retroalimentacion: Usar código ajeno fuera de lo que autoriza su licencia es una infracción.
+            fundamento: lfda-24
+          - texto: La uso, pero borro el nombre del autor para que no se note.
+            valor: 0
+            consecuencia: Además de incumplir la licencia, se viola el derecho moral de paternidad del autor.
+            retroalimentacion: Borrar el aviso de autor empeora la falta.
+            fundamento: lfda-21

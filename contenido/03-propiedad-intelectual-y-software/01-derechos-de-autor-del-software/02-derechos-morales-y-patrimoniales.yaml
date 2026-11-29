@@ -1,0 +1,85 @@
+actividad:
+  titulo: "Actividad: derechos morales y patrimoniales"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: relacion
+      enunciado: Relaciona cada situación con el derecho que se ejerce.
+      retroalimentacion: Los morales protegen el vínculo con el autor; los patrimoniales, la explotación económica.
+      leccion_repaso: derechos-morales-y-patrimoniales
+      parejas:
+        - izquierda: Exigir aparecer en los créditos del código
+          derecha: Derecho moral de paternidad
+        - izquierda: Oponerte a cambios que dañen tu reputación
+          derecha: Derecho moral de integridad
+        - izquierda: Vender licencias de una app
+          derecha: Derecho patrimonial de explotación
+        - izquierda: Autorizar que otros distribuyan tu programa
+          derecha: Derecho patrimonial de distribución
+    - tipo: verdadero_falso
+      enunciado: Puedes vender tus derechos morales sobre un programa a la empresa que te contrató.
+      retroalimentacion: Los derechos morales son inalienables e irrenunciables; lo que se cede son los patrimoniales.
+      fundamento: lfda-19
+      leccion_repaso: derechos-morales-y-patrimoniales
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. Los derechos morales no se pueden ceder.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: Programas un sistema de inventarios como empleado de una empresa, en tu horario y por instrucciones de tu jefa. Si no pactaron otra cosa, ¿de quién son los derechos patrimoniales?
+      retroalimentacion: Los derechos patrimoniales de un programa hecho por un empleado en sus funciones corresponden al empleador, salvo pacto en contrario.
+      fundamento: lfda-103
+      leccion_repaso: derechos-morales-y-patrimoniales
+      opciones:
+        - texto: De la empresa.
+          valor: 1
+          retroalimentacion: Correcto. Tú conservas el derecho a ser reconocido como autor.
+        - texto: Tuyos, porque tú escribiste el código.
+          valor: 0
+          retroalimentacion: Escribirlo te hace autor, pero en este caso los derechos patrimoniales son del empleador.
+        - texto: Del INDAUTOR.
+          valor: 0
+          retroalimentacion: El INDAUTOR administra la ley; no es dueño de las obras.
+    - tipo: opcion_multiple
+      enunciado: Un cliente compró los derechos patrimoniales de una app que hiciste y ahora la quiere actualizar con otro programador. ¿Puedes impedirlo alegando que se viola la integridad de tu obra?
+      retroalimentacion: En el software la integridad está muy acotada; quien tiene los derechos patrimoniales puede adaptar, corregir y actualizar el programa.
+      fundamento: lfda-106
+      leccion_repaso: derechos-morales-y-patrimoniales
+      opciones:
+        - texto: No. El cliente puede actualizar y corregir el programa.
+          valor: 1
+          retroalimentacion: Correcto. El software necesita evolucionar para no quedar obsoleto.
+        - texto: Sí, nadie puede modificar mi código sin mi permiso.
+          valor: 0
+          retroalimentacion: Al ceder los derechos patrimoniales, el cliente puede adaptar el programa.
+        - texto: Sí, si le cobro una cuota por cada cambio.
+          valor: 0
+          retroalimentacion: Ya cediste los derechos patrimoniales; no puedes condicionar las actualizaciones.
+casos:
+  - titulo: "Caso: el proyecto de fin de semana"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Trabajas en una agencia de software. Los fines de semana, con tu propia laptop, programaste una app de
+          recetas que no tiene nada que ver con los proyectos de la agencia. Tu jefe la ve y te dice que, como eres
+          empleado, la app es de la empresa. ¿Qué haces?
+        fundamento: lfda-103
+        opciones:
+          - texto: Le explico que la hice fuera de mis funciones, sin recursos de la agencia, y reviso mi contrato para confirmar que no hay un pacto distinto.
+            valor: 1
+            consecuencia: El contrato no dice nada sobre proyectos personales y la app queda como tuya.
+            retroalimentacion: El código es del empleador cuando lo creas en tus funciones o por sus instrucciones; revisar el contrato confirma que no hay otro pacto.
+            fundamento: lfda-103
+          - texto: Le cedo la app para no tener problemas en el trabajo.
+            valor: 0
+            consecuencia: Pierdes la posibilidad de publicarla y venderla por tu cuenta.
+            retroalimentacion: Renuncias a unos derechos patrimoniales que probablemente eran tuyos.
+            fundamento: lfda-24
+          - texto: La publico de inmediato a mi nombre sin revisar nada.
+            valor: 0.5
+            consecuencia: La app sale, pero el conflicto con tu jefe sigue abierto y no sabes si tu contrato dice algo.
+            retroalimentacion: Probablemente tienes razón, pero sin revisar el contrato te expones a un pacto que no conocías.
+            fundamento: lfda-103

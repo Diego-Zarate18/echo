@@ -1,12 +1,12 @@
 import type { ComponentType } from "react";
 import {
-  IconoAccesibilidad,
   IconoBalanza,
   IconoBaseDeDatos,
   IconoCandado,
-  IconoEscudo,
+  IconoCodigoDerechosDeAutor,
+  IconoEscudoCandado,
+  IconoFiguraAccesible,
   IconoInsignia,
-  IconoOjo,
 } from "@/componentes/ui/iconos/iconos";
 import type { PropsIcono } from "@/componentes/ui/iconos/Icono";
 
@@ -35,9 +35,9 @@ const tonos: readonly Tono[] = [
 const iconos: Record<number, ComponentType<PropsIcono>> = {
   1: IconoBalanza,
   2: IconoBaseDeDatos,
-  3: IconoOjo,
-  4: IconoEscudo,
-  5: IconoAccesibilidad,
+  3: IconoCodigoDerechosDeAutor,
+  4: IconoEscudoCandado,
+  5: IconoFiguraAccesible,
 };
 
 /** Los puntos del anillo son siempre café al 38 % sobre la superficie hundida (#AD9886), sea cual sea el color del módulo. */

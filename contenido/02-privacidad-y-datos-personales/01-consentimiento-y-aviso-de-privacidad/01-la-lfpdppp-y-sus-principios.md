@@ -6,6 +6,8 @@ publicado: true
 
 ## Qué protege la ley
 
+![Tarjeta de identificación junto a un candado pequeño sobre una mesa de madera.](/imagenes/contenido/dato-personal.webp)
+
 En México, los datos personales que manejan las empresas y las personas privadas están protegidos por la **Ley Federal de Protección de Datos Personales en Posesión de los Particulares** (LFPDPPP). La ley vigente se publicó en el *Diario Oficial de la Federación* el 20 de marzo de 2025 y sustituyó a la de 2010.
 
 Su objetivo es que cada persona controle quién usa su información, para qué y cómo. La Constitución reconoce ese control como un derecho en su artículo 16.
@@ -41,4 +43,4 @@ Quien diseña la base de datos, el formulario de registro o la integración con 
 
 ## Fuentes
 
-- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 1, 2 y 5. <https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf>
+- Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025), artículos 1, 2 y 5. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf

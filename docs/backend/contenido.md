@@ -100,6 +100,10 @@ Un **código de ética** reúne las normas que orientan cómo actúa una profesi
 …
 ```
 
+- El texto de la sección usa solo el Markdown que dibuja la app (DEC-57): títulos `###` y `####`, párrafos,
+  `**negritas**`, `*cursivas*`, listas `-` y `1.`, casillas `- [ ]`, citas `>` y tablas. Nada de HTML ni `<…>`, enlaces
+  `[…](…)`, otras imágenes, código ni sangrías: una URL se escribe como texto. El cargador rechaza la lección y dice
+  el archivo, la sección y la línea.
 - La imagen lleva su texto alternativo entre corchetes (obligatorio, DEC-71) y, opcionalmente, un pie entre comillas.
   La ruta es la de la carpeta pública del frontend y empieza con `/`.
 - Las imágenes de las secciones van en `frontend/public/imagenes/contenido/` (`/imagenes/contenido/<nombre>.webp`):

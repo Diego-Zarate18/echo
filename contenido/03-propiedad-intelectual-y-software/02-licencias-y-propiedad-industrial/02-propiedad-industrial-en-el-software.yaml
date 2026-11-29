@@ -1,0 +1,84 @@
+actividad:
+  titulo: "Actividad: propiedad industrial en el software"
+  instrucciones: Responde las preguntas. Puedes repetir la actividad cuando quieras; se queda tu mejor calificación.
+  preguntas:
+    - tipo: relacion
+      enunciado: Relaciona cada elemento de una app con la figura de propiedad industrial que lo protege.
+      retroalimentacion: La LFPPI protege la identidad, los secretos y las soluciones técnicas de una aplicación.
+      leccion_repaso: propiedad-industrial-en-el-software
+      parejas:
+        - izquierda: El nombre y el ícono de la app
+          derecha: Marca
+        - izquierda: Un modelo de IA que no se ha divulgado
+          derecha: Secreto industrial
+        - izquierda: Software que controla un proceso técnico novedoso
+          derecha: Patente
+        - izquierda: La estética de la interfaz gráfica
+          derecha: Diseño industrial
+    - tipo: verdadero_falso
+      enunciado: En México un programa de computación, como tal, se puede patentar.
+      retroalimentacion: Los programas de computación, como tales, no se consideran invenciones; lo patentable son las invenciones implementadas por computadora que cumplen los requisitos.
+      fundamento: lfppi-47
+      leccion_repaso: propiedad-industrial-en-el-software
+      opciones:
+        - texto: Verdadero
+          valor: 0
+          retroalimentacion: No. El código como tal se protege por derecho de autor.
+        - texto: Falso
+          valor: 1
+          retroalimentacion: Correcto.
+    - tipo: opcion_multiple
+      enunciado: ¿Cuánto dura el registro de una marca?
+      retroalimentacion: El registro de una marca dura diez años desde su otorgamiento y se puede renovar por periodos iguales.
+      fundamento: lfppi-178
+      leccion_repaso: propiedad-industrial-en-el-software
+      opciones:
+        - texto: Diez años, renovables.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: Veinte años improrrogables.
+          valor: 0
+          retroalimentacion: Esa es la vigencia de una patente.
+        - texto: Para siempre, sin renovar.
+          valor: 0
+          retroalimentacion: La marca se debe renovar.
+    - tipo: opcion_multiple
+      enunciado: ¿Qué institución administra la Ley Federal de Protección a la Propiedad Industrial?
+      retroalimentacion: La LFPPI la administra el Instituto Mexicano de la Propiedad Industrial (IMPI).
+      leccion_repaso: propiedad-industrial-en-el-software
+      opciones:
+        - texto: El IMPI.
+          valor: 1
+          retroalimentacion: Correcto.
+        - texto: El INDAUTOR.
+          valor: 0
+          retroalimentacion: El INDAUTOR administra la Ley Federal del Derecho de Autor.
+        - texto: La PROFECO.
+          valor: 0
+          retroalimentacion: La PROFECO protege a los consumidores, no la propiedad industrial.
+casos:
+  - titulo: "Caso: el algoritmo de la competencia"
+    instrucciones: Lee el caso y elige qué harías. En los casos cuenta tu primera decisión.
+    preguntas:
+      - tipo: decision
+        enunciado: >-
+          Acabas de entrar a una startup. Un compañero que viene de la competencia ofrece compartir el algoritmo de
+          recomendaciones que usaban allá, y que la empresa guardaba con acceso restringido, para mejorar el de ustedes.
+          ¿Qué haces?
+        fundamento: lfppi-163
+        opciones:
+          - texto: Le digo que no lo comparta, porque es un secreto industrial de su antigua empresa, y propongo diseñar nuestro propio algoritmo.
+            valor: 1
+            consecuencia: El equipo desarrolla su propio algoritmo y la startup evita una demanda por apropiarse de un secreto ajeno.
+            retroalimentacion: Reconoces que la información confidencial que da ventaja competitiva está protegida como secreto industrial.
+            fundamento: lfppi-163
+          - texto: Acepto verlo solo para inspirarme, sin copiarlo.
+            valor: 0.5
+            consecuencia: El compañero igual revela información confidencial y tu diseño queda contaminado por ella.
+            retroalimentacion: Aunque no lo copies, conocer un secreto industrial ajeno de esta forma ya es un riesgo para ti y para la empresa.
+            fundamento: lfppi-163
+          - texto: Lo usamos; si ya está en la cabeza de mi compañero, es suyo.
+            valor: 0
+            consecuencia: La competencia detecta su algoritmo en la app y demanda a la startup ante el IMPI.
+            retroalimentacion: El secreto pertenece a la empresa que lo protegía, no a quien lo conoce por su trabajo.
+            fundamento: lfppi-163

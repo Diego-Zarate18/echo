@@ -8,7 +8,7 @@ import { Migas } from "@/componentes/ui/Migas";
 import { Pastilla } from "@/componentes/ui/Pastilla";
 import { IconoCasilla, IconoCirculoCheck, IconoCirculoPunto, IconoDilema, IconoLista } from "@/componentes/ui/iconos/iconos";
 import { formatearFecha } from "@/lib/fechas";
-import { analizarMarkdown } from "@/lib/markdown/analizar";
+import { analizarMarkdown, ErrorDeMarkdown, type Bloque } from "@/lib/markdown/analizar";
 import { dibujarBloques } from "@/lib/markdown/renderizar";
 import { cargarCurso, cargarLeccion, cargarModulo } from "../datos/modulos";
 import { AvanceDeLeccion, TerminarLeccion } from "./AvanceDeLeccion";
@@ -26,6 +26,20 @@ export function LeccionCargando() {
       </div>
     </div>
   );
+}
+
+/**
+ * El texto de una sección ya analizado, o `null` si trae Markdown fuera del subconjunto: así falla solo esa sección y
+ * no toda la página. El cargador ya lo rechaza (markdown.ts del backend); esto cubre contenido cargado antes.
+ */
+function bloquesDeSeccion(cuerpo: string, donde: string): Bloque[] | null {
+  try {
+    return analizarMarkdown(cuerpo);
+  } catch (error) {
+    if (!(error instanceof ErrorDeMarkdown)) throw error;
+    console.error(`Sección sin dibujar (${donde}): ${error.message}`);
+    return null;
+  }
 }
 
 /** Sección pedida en `?seccion=` si es válida; si no, la última que vio el alumno (retomar). */
@@ -69,6 +83,7 @@ export async function Leccion({
   const pedida = seccionPedida(consulta, total);
   const actual = pedida ?? Math.min(Math.max(leccion.ultimaSeccion, 1), total);
   const seccion = leccion.secciones[actual - 1];
+  const bloques = bloquesDeSeccion(seccion.cuerpo, `${leccionSlug} §${actual}`);
   const terminada = leccion.terminadaEn !== null;
   const retomando = pedida === null && !terminada && leccion.ultimaSeccion > 1;
   const base = `/modulos/${moduloSlug}/${cursoSlug}/${leccionSlug}`;
@@ -146,11 +161,17 @@ export async function Leccion({
             {seccion.titulo}
           </h2>
           <div className="mt-5 flex flex-col gap-4 text-cuerpo text-marca-cafe [&_ol]:list-decimal [&_ol]:pl-6 [&_ul]:list-disc [&_ul]:pl-6">
-            {dibujarBloques(analizarMarkdown(seccion.cuerpo), {
-              prefijo: `seccion-${seccion.orden}`,
-              tituloDeSeccion: seccion.titulo,
-              iconoDeCasilla: <IconoCasilla className="size-5" />,
-            })}
+            {bloques ? (
+              dibujarBloques(bloques, {
+                prefijo: `seccion-${seccion.orden}`,
+                tituloDeSeccion: seccion.titulo,
+                iconoDeCasilla: <IconoCasilla className="size-5" />,
+              })
+            ) : (
+              <Alerta tono="error" role="alert" titulo="No pudimos mostrar el texto de esta sección">
+                Es un problema nuestro, no de tu conexión. Puedes seguir con las demás secciones de la lección.
+              </Alerta>
+            )}
           </div>
           {seccion.imagen ? (
             <figure className="mt-6 flex flex-col gap-2">
