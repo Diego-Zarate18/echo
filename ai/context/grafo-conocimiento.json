@@ -1,8 +1,8 @@
 {
   "meta": {
     "nombre": "Grafo de conocimiento — Echo",
-    "version": "1.11.0",
-    "actualizado": "2026-11-14",
+    "version": "1.12.0",
+    "actualizado": "2026-11-28",
     "fase": "Backend: Fase 8 (limpieza diaria, carga de contenido, retiro y respaldo) implementada; falta comprobarla en el equipo. Las Fases 2 a 7 están terminadas. Siguiente: Fase 9 (cumplimiento del contrato). El frontend sigue con otra persona del equipo desde la Tarea 12.",
     "historial": [
       {
@@ -164,6 +164,11 @@
         "version": "1.11.0",
         "fecha": "2026-11-14",
         "cambio": "Fase 8: procesos de limpieza y carga de contenido, respaldo con gpg; DEC-120; revisiones de DEC-69 y OP-37; OP-34 a OP-37 marcadas como implementadas."
+      },
+      {
+        "version": "1.12.0",
+        "fecha": "2026-11-28",
+        "cambio": "Tarea 18: DEC-121 (módulos 4 y 5 «Próximamente» solo en el frontend) y revisión de DEC-81 (la insignia es el medallón del componente Insignia; Moris no aparece en las insignias)."
       }
     ],
     "proposito": "Fuente de verdad del contexto, requerimientos, decisiones técnicas, modelo de datos y vistas de Echo, para personas y agentes de IA.",
@@ -5712,11 +5717,12 @@
     {
       "id": "DEC-81",
       "tipo": "decision",
-      "nombre": "Sellos de insignia con Moris",
-      "descripcion": "Cada módulo tiene un sello: una imagen sobria con Moris, sin aspecto de videojuego (sin brillos, rayos, puntos ni niveles), cargada en la tabla imagen con su texto alternativo (INV-13). Hay una sola imagen por insignia: el estado pendiente se dibuja en la interfaz con el sello atenuado, un candado y el texto «Pendiente: te faltan N cursos», nunca solo con gris. Las insignias son informativas (RN-07, DEC-53).",
+      "nombre": "Sellos de insignia: medallón temático por módulo",
+      "descripcion": "Cada módulo tiene un sello: un medallón sobrio con el ícono de su tema sobre el color del módulo (café, bosque o terracota, en ese orden), sin aspecto de videojuego (sin brillos, rayos, puntos ni niveles). Lo dibuja el componente Insignia del frontend según el orden del módulo, y la imagen de la tabla imagen es ese mismo medallón obtenido, exportado a frontend/public/imagenes/insignias/ con su texto alternativo (INV-13). Moris es solo la mascota de la interfaz: no aparece en ninguna insignia. Hay una sola imagen por insignia: el estado pendiente se dibuja en la interfaz con el sello atenuado, un candado y el texto «Pendiente: te faltan N cursos», nunca solo con gris. Las insignias son informativas (RN-07, DEC-53).",
       "estado": "decidido",
       "detalles": {
-        "origen": "Revisión de pantallas con el equipo (18/10)"
+        "origen": "Revisión de pantallas con el equipo (18/10)",
+        "revision": "28/11/2026 (v1.12.0): desde la Tarea 17 la insignia es el medallón del componente Insignia y Moris queda fuera de las insignias. Sellos en Figma: catálogo 100:3542 (módulo 3: «<©>», 100:3841)."
       }
     },
     {
@@ -6769,6 +6775,17 @@
         "origen": "Formato y plan aprobados por la persona del equipo el 14/11/2026 (Fase 8); el contenido real lo escribe y lo carga el equipo",
         "historial": "Las consultas del historial (detalle de un intento) muestran las preguntas respondidas en ese intento aunque después se hayan retirado (DEC-15).",
         "prueba": "La semilla convertida a este formato y cargada en una base vacía queda igual a la de contenido.sql, y una segunda carga no cambia nada."
+      }
+    },
+    {
+      "id": "DEC-121",
+      "tipo": "decision",
+      "nombre": "Módulos 4 y 5 «Próximamente»",
+      "descripcion": "Mientras no se publiquen, los módulos 4 («Seguridad y ética de los datos») y 5 («Tecnología, sociedad y accesibilidad») se anuncian solo en el frontend, con una lista fija: en Módulos (SCR-06), después de los módulos que da la API, una tarjeta de la variante bloqueada con su sello pendiente, título, descripción y la pastilla «Próximamente», sin enlace, sin porcentaje, sin requisito y fuera del buscador; en Mi progreso (SCR-14), sus insignias en el catálogo marcadas «Próximamente». Se muestran solo para los órdenes que la API no trae, así que desaparecen solas al publicar el módulo real. No cambian el contrato, la API ni la base: el avance general, las barras y el contador «x de y insignias obtenidas» cuentan solo los módulos publicados (OP-15, OP-28), porque contar módulos inexistentes impediría llegar al 100 %. La tarjeta es informativa y no recibe foco (DEC-71).",
+      "estado": "decidido",
+      "detalles": {
+        "origen": "Aprobado por Diego, por el equipo, el 28/11/2026 tras la prueba real con los módulos 1 y 2 (Tarea 18)",
+        "figma": "Tarjetas 85:748 y 85:772; sellos 100:3849 y 100:3856. Figma no tiene estado «Próximamente»: se usa la Pastilla tenue con el ícono de reloj."
       }
     }
   ],
@@ -14433,6 +14450,31 @@
       "origen": "DEC-120",
       "destino": "MOD-CARGA",
       "relacion": "afecta_a"
+    },
+    {
+      "origen": "DEC-121",
+      "destino": "DEC-81",
+      "relacion": "depende_de"
+    },
+    {
+      "origen": "DEC-121",
+      "destino": "DEC-71",
+      "relacion": "depende_de"
+    },
+    {
+      "origen": "SCR-06",
+      "destino": "DEC-121",
+      "relacion": "regida_por"
+    },
+    {
+      "origen": "SCR-14",
+      "destino": "DEC-121",
+      "relacion": "regida_por"
+    },
+    {
+      "origen": "OP-15",
+      "destino": "DEC-121",
+      "relacion": "regida_por"
     }
   ]
 }
