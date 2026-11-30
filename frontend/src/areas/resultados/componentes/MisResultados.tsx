@@ -76,6 +76,8 @@ export async function MisResultados({ searchParams }: { searchParams: Promise<Re
   const desde = diaDeFiltro(leer("desde"));
   const hasta = diaDeFiltro(leer("hasta"));
   const hayFiltros = Boolean(modulo || tipo || desde || hasta);
+  // Sin JavaScript nadie revisa el rango antes de enviar: si llega al revés, se explica en vez de mostrar solo «ningún resultado».
+  const rangoAlReves = Boolean(desde && hasta && hasta < desde);
 
   const [resultado, modulos] = await Promise.all([
     apiServidor.listarResultados({ consulta: { modulo: modulo || undefined, tipo: tipo || undefined, desde: desde || undefined, hasta: hasta || undefined } }),
@@ -108,7 +110,7 @@ export async function MisResultados({ searchParams }: { searchParams: Promise<Re
         Todo lo que has enviado: actividades, casos prácticos y exámenes. Se marca tu mejor intento; en los casos cuenta el primero.
       </p>
 
-      <form method="get" action="/mis-resultados" aria-label="Filtrar resultados" className="mt-8 grid gap-4 rounded-tarjeta bg-superficie-elevada p-5 shadow-relieve sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_auto] lg:items-end md:p-6">
+      <form method="get" action="/mis-resultados" aria-label="Filtrar resultados" className="mt-8 grid gap-4 rounded-tarjeta bg-superficie-elevada p-5 shadow-relieve sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_auto] lg:items-start md:p-6">
         <label className="flex flex-col gap-2 text-detalle font-bold text-marca-cafe">
           Módulo
           <select name="modulo" defaultValue={modulo} className={claseSelector}>
@@ -128,16 +130,20 @@ export async function MisResultados({ searchParams }: { searchParams: Promise<Re
           </select>
         </label>
         <CampoFecha nombre="desde" etiqueta="Desde" valorInicial={aDiaMesAnio(desde)} />
-        <CampoFecha nombre="hasta" etiqueta="Hasta" valorInicial={aDiaMesAnio(hasta)} alinear="fin" />
-        <div className="flex flex-wrap gap-3 sm:col-span-2 lg:col-span-1">
-          <button type="submit" className="inline-flex h-12 items-center rounded-full bg-marca-cafe px-6 font-titulo text-menor font-bold text-marca-crema focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-marca-bosque">
-            Aplicar
-          </button>
-          {hayFiltros ? (
-            <Link href="/mis-resultados" className="inline-flex h-12 items-center px-2 font-titulo text-menor font-bold text-marca-cafe underline underline-offset-4">
-              Limpiar filtros
-            </Link>
-          ) : null}
+        <CampoFecha nombre="hasta" etiqueta="Hasta" valorInicial={aDiaMesAnio(hasta)} alinear="fin" noAntesDe={{ nombre: "desde", etiqueta: "Desde" }} />
+        {/* Arriba y no abajo: el aviso de una fecha crece hacia abajo sin mover los campos. El hueco iguala la altura de las etiquetas. */}
+        <div className="flex flex-col gap-2 sm:col-span-2 lg:col-span-1">
+          <span aria-hidden="true" className="hidden text-detalle font-bold lg:block">&nbsp;</span>
+          <div className="flex flex-wrap gap-3">
+            <button type="submit" className="inline-flex h-12 items-center rounded-full bg-marca-cafe px-6 font-titulo text-menor font-bold text-marca-crema focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-marca-bosque">
+              Aplicar
+            </button>
+            {hayFiltros ? (
+              <Link href="/mis-resultados" className="inline-flex h-12 items-center px-2 font-titulo text-menor font-bold text-marca-cafe underline underline-offset-4">
+                Limpiar filtros
+              </Link>
+            ) : null}
+          </div>
         </div>
       </form>
 
@@ -149,7 +155,9 @@ export async function MisResultados({ searchParams }: { searchParams: Promise<Re
       {resultados.length === 0 ? (
         <section className="mt-4 flex flex-col items-start gap-3 rounded-tarjeta bg-superficie-elevada p-8 shadow-relieve">
           <h2 className="font-titulo text-tarjeta font-extrabold text-marca-cafe">Ningún resultado coincide</h2>
-          <p className="text-cuerpo text-marca-cafe">Prueba con otro módulo, tipo o rango de fechas.</p>
+          <p className="text-cuerpo text-marca-cafe">
+            {rangoAlReves ? "La fecha «Hasta» es anterior a «Desde». Corrige el rango y vuelve a aplicar." : "Prueba con otro módulo, tipo o rango de fechas."}
+          </p>
           <Link href="/mis-resultados" className="inline-flex min-h-11 items-center font-titulo text-menor font-bold text-marca-cafe underline underline-offset-4">
             Limpiar filtros
           </Link>

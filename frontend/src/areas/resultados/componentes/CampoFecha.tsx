@@ -61,7 +61,7 @@ function aplicarMascara(crudo: string): string {
 
 function mensajeDeError(texto: string): string {
   if (!texto) return "";
-  if (texto.length < 10) return "Escribe la fecha completa con el formato DD/MM/AAAA. Por ejemplo, 05/11/2026.";
+  if (texto.length < 10) return "Completa la fecha: DD/MM/AAAA.";
   return leerDia(texto) ? "" : "Esa fecha no existe. Revisa el día y el mes.";
 }
 
@@ -73,7 +73,12 @@ type PropsCampoFecha = {
   valorInicial: string;
   /** Hacia dónde se abre el calendario, para que no se salga de la tarjeta. */
   alinear?: "inicio" | "fin";
+  /** Campo del mismo formulario con el que empieza el rango: esta fecha no puede ser anterior a la suya («Hasta» frente a «Desde»). */
+  noAntesDe?: { nombre: string; etiqueta: string };
 };
+
+/** Avisa a los demás campos de fecha del formulario que cambió una fecha, para que revisen el rango. */
+const EVENTO_CAMBIO = "echo:cambio-de-fecha";
 
 const claseCampo =
   "h-12 w-full rounded-fila border-[1.5px] bg-superficie-elevada pl-3 pr-12 text-menor text-marca-cafe focus-visible:border-marca-bosque focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-marca-bosque";
@@ -87,7 +92,7 @@ const claseAccion =
  * El campo es de texto y se manda en el formulario GET, así que sin JavaScript sigue funcionando como antes;
  * con JavaScript avisa en el momento si la fecha no existe, en vez de ignorarla (WCAG 3.3.1).
  */
-export function CampoFecha({ nombre, etiqueta, valorInicial, alinear = "inicio" }: PropsCampoFecha) {
+export function CampoFecha({ nombre, etiqueta, valorInicial, alinear = "inicio", noAntesDe }: PropsCampoFecha) {
   const id = useId();
   const idError = `${id}-error`;
   const idCalendario = `${id}-calendario`;
@@ -105,14 +110,38 @@ export function CampoFecha({ nombre, etiqueta, valorInicial, alinear = "inicio" 
   // El envío y la salida del campo leen el texto desde un ref: se actualiza en un efecto, no al renderizar.
   useEffect(() => {
     textoActual.current = texto;
+    entrada.current?.form?.dispatchEvent(new Event(EVENTO_CAMBIO));
   }, [texto]);
+
+  /** Formato y día existente; si es el final de un rango, que no quede antes del inicio. */
+  function validar(valor: string): string {
+    const aviso = mensajeDeError(valor);
+    if (aviso || !valor || !noAntesDe) return aviso;
+    const otro = entrada.current?.form?.elements.namedItem(noAntesDe.nombre);
+    const inicio = otro instanceof HTMLInputElement ? leerDia(otro.value) : null;
+    const fin = leerDia(valor);
+    return inicio && fin && aIso(fin) < aIso(inicio) ? `No puede ser anterior a «${noAntesDe.etiqueta}» (${aTexto(inicio)}).` : "";
+  }
+  const validarActual = useRef(validar);
+  useEffect(() => {
+    validarActual.current = validar;
+  });
+
+  // Si ya hay un aviso y cambia la otra fecha del rango, se vuelve a revisar (y se quita si ya quedó bien).
+  useEffect(() => {
+    const formulario = entrada.current?.form;
+    if (!formulario) return;
+    const alCambiar = () => setError((previo) => (previo ? validarActual.current(textoActual.current) : previo));
+    formulario.addEventListener(EVENTO_CAMBIO, alCambiar);
+    return () => formulario.removeEventListener(EVENTO_CAMBIO, alCambiar);
+  }, []);
 
   // Al enviar el formulario con una fecha mal escrita, se avisa y se detiene el envío.
   useEffect(() => {
     const formulario = entrada.current?.form;
     if (!formulario) return;
     const alEnviar = (evento: SubmitEvent) => {
-      const aviso = mensajeDeError(textoActual.current);
+      const aviso = validarActual.current(textoActual.current);
       if (!aviso) return;
       setError(aviso);
       if (!evento.defaultPrevented) entrada.current?.focus();
@@ -132,8 +161,8 @@ export function CampoFecha({ nombre, etiqueta, valorInicial, alinear = "inicio" 
   function cambiarTexto(nuevo: string) {
     const conMascara = aplicarMascara(nuevo);
     setTexto(conMascara);
-    // El aviso se quita en cuanto la fecha queda bien; uno nuevo solo aparece al salir del campo o al enviar.
-    if (error && !mensajeDeError(conMascara)) setError("");
+    // El aviso se quita en cuanto la fecha queda bien; uno nuevo solo aparece al enviar o al elegir en el calendario.
+    if (error && !validar(conMascara)) setError("");
   }
 
   function abrir() {
@@ -152,7 +181,7 @@ export function CampoFecha({ nombre, etiqueta, valorInicial, alinear = "inicio" 
 
   function elegir(dia: Dia) {
     setTexto(aTexto(dia));
-    setError("");
+    setError(validar(aTexto(dia)));
     cerrar(true);
   }
 
@@ -210,7 +239,9 @@ export function CampoFecha({ nombre, etiqueta, valorInicial, alinear = "inicio" 
           const siguiente = evento.relatedTarget as Node | null;
           if (siguiente && contenedor.current?.contains(siguiente)) return;
           setAbierto(false);
-          setError(mensajeDeError(textoActual.current));
+          // Al salir solo se actualiza un aviso que ya estaba. Uno nuevo aparece al enviar: si apareciera aquí, en móvil
+          // empujaría «Aplicar» hacia abajo entre que se presiona y se suelta, y el toque se perdería.
+          setError((previo) => (previo ? validar(textoActual.current) : previo));
         }}
       >
         {/* Texto y no type="date": el selector nativo sigue el idioma del navegador (mm/dd/yyyy en inglés). */}
