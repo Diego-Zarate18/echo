@@ -90,6 +90,49 @@ test.describe("SCR-09 a SCR-16 y aviso de sesión", () => {
     await revisarAccesibilidad(page);
   });
 
+  test("SCR-15 · Filtro de fechas: máscara, aviso y calendario", async ({ page }) => {
+    await escenario("examen-en-espera");
+    await entrar(page);
+    await page.goto("/mis-resultados");
+    const desde = page.getByLabel("Desde", { exact: false });
+
+    // Máscara: solo dígitos y las diagonales se ponen solas.
+    await desde.fill("");
+    await desde.pressSequentially("05112026");
+    await expect(desde).toHaveValue("05/11/2026");
+    await desde.fill("");
+    await desde.pressSequentially("31022026999");
+    await expect(desde).toHaveValue("31/02/2026");
+
+    // Una fecha que no existe se avisa, no se ignora, y el formulario no se envía.
+    await page.getByRole("button", { name: "Aplicar" }).click();
+    await expect(page.getByText("Esa fecha no existe")).toBeVisible();
+    await expect(desde).toHaveAttribute("aria-invalid", "true");
+    await expect(page).toHaveURL(/\/mis-resultados$/);
+    await revisarAccesibilidad(page);
+
+    // Calendario: se abre con el botón, se navega con el teclado y Escape devuelve el foco al botón.
+    await desde.fill("");
+    const abrir = page.getByRole("button", { name: /Elegir fecha en el calendario: Desde/ });
+    await abrir.click();
+    const calendario = page.getByRole("dialog", { name: /Calendario: Desde/ });
+    await expect(calendario).toBeVisible();
+    await revisarAccesibilidad(page);
+    await page.keyboard.press("Escape");
+    await expect(calendario).toBeHidden();
+    await expect(abrir).toBeFocused();
+
+    // Elegir un día llena el campo en DD/MM/AAAA y el filtro llega a la URL como AAAA-MM-DD.
+    await desde.fill("05/11/2026");
+    await abrir.click();
+    await expect(calendario.getByRole("button", { name: "5 de noviembre de 2026", exact: true })).toBeFocused();
+    await page.keyboard.press("ArrowRight");
+    await page.keyboard.press("Enter");
+    await expect(desde).toHaveValue("06/11/2026");
+    await page.getByRole("button", { name: "Aplicar" }).click();
+    await page.waitForURL("**/mis-resultados?**desde=06%2F11%2F2026**");
+  });
+
   test("SCR-15 · Sin intentos muestra el estado vacío", async ({ page }) => {
     await escenario("nuevo");
     await entrar(page);
