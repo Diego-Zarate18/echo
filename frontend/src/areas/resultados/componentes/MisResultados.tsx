@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ErrorDePantalla } from "@/componentes/estructura/ErrorDePantalla";
 import { Boton } from "@/componentes/ui/Boton";
+import { CampoFecha } from "./CampoFecha";
 import { IconoCirculoCheck } from "@/componentes/ui/iconos/iconos";
 import { apiServidor } from "@/lib/api/servidor";
 import type { components } from "@/lib/api/esquema";
@@ -126,15 +127,8 @@ export async function MisResultados({ searchParams }: { searchParams: Promise<Re
             ))}
           </select>
         </label>
-        <label className="flex flex-col gap-2 text-detalle font-bold text-marca-cafe">
-          Desde<span className="sr-only"> (día, mes y año)</span>
-          {/* Texto y no type="date": el selector nativo sigue el idioma del navegador (mm/dd/yyyy en inglés). */}
-          <input type="text" inputMode="numeric" name="desde" placeholder="DD/MM/AAAA" autoComplete="off" maxLength={10} defaultValue={aDiaMesAnio(desde)} className={claseSelector} />
-        </label>
-        <label className="flex flex-col gap-2 text-detalle font-bold text-marca-cafe">
-          Hasta<span className="sr-only"> (día, mes y año)</span>
-          <input type="text" inputMode="numeric" name="hasta" placeholder="DD/MM/AAAA" autoComplete="off" maxLength={10} defaultValue={aDiaMesAnio(hasta)} className={claseSelector} />
-        </label>
+        <CampoFecha nombre="desde" etiqueta="Desde" valorInicial={aDiaMesAnio(desde)} />
+        <CampoFecha nombre="hasta" etiqueta="Hasta" valorInicial={aDiaMesAnio(hasta)} alinear="fin" />
         <div className="flex flex-wrap gap-3 sm:col-span-2 lg:col-span-1">
           <button type="submit" className="inline-flex h-12 items-center rounded-full bg-marca-cafe px-6 font-titulo text-menor font-bold text-marca-crema focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-marca-bosque">
             Aplicar
