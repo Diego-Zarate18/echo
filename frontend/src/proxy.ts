@@ -7,6 +7,8 @@ import { COOKIE_REGISTRO_GOOGLE, COOKIE_SESION, ENCABEZADO_RUTA, RUTA_INICIO_APP
  * - Una ruta de `(app)` sin cookie va a `/iniciar-sesion?volver=<ruta>`.
  * - `/` e `/iniciar-sesion` con cookie van a `/modulos` (DEC-78: son solo para quien no tiene sesión). La excepción es
  *   `/iniciar-sesion?motivo=expirada`: ahí la cookie sigue en el navegador pero ya no vale, y redirigir haría un ciclo.
+ *   En esa pantalla se expira la cookie vencida: si se quedara, el logo y «Volver al inicio» (`/`) irían a `/modulos`,
+ *   que vuelve a mandar aquí, y la persona no podría llegar a la página de inicio.
  * - `/aceptar` (SCR-19) pasa con la cookie de sesión (versión nueva) o con la temporal de Google (primera entrada).
  *   Sin ninguna de las dos va a `/iniciar-sesion` (DEC-85, grafo 1.5.3).
  */
@@ -17,7 +19,12 @@ export function proxy(solicitud: NextRequest) {
   if (pathname === "/" || pathname === "/iniciar-sesion") {
     const expirada = pathname === "/iniciar-sesion" && searchParams.get("motivo") === "expirada";
     if (conCookie && !expirada) return NextResponse.redirect(new URL(RUTA_INICIO_APP, solicitud.url));
-    return NextResponse.next();
+    const respuesta = NextResponse.next();
+    if (conCookie && expirada) {
+      // Mismos atributos con los que la crea el backend: el prefijo `__Host-` exige Secure y Path=/, y no lleva Domain.
+      respuesta.cookies.set(COOKIE_SESION, "", { maxAge: 0, path: "/", secure: true, httpOnly: true, sameSite: "lax" });
+    }
+    return respuesta;
   }
 
   if (pathname === "/aceptar") {

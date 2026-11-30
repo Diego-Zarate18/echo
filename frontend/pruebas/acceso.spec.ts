@@ -174,6 +174,29 @@ test.describe("SCR-01 · Iniciar sesión y sesión del frontend", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Te damos la bienvenida, Alma");
   });
 
+  test("sesión vencida: se borra la cookie vencida y el logo o «Volver al inicio» llegan a la página de inicio", async ({ page }) => {
+    await page.goto("/iniciar-sesion");
+    await entrar(page, ALUMNA, CONTRASENA);
+    await page.waitForURL("**/modulos");
+
+    // Desde otro navegador se cierran todas las sesiones: la cookie sigue en este, pero ya no vale.
+    const otro = await (await Alumno.nuevo()).entrar();
+    expect((await otro.pedir("DELETE", "/api/sesiones")).status()).toBe(204);
+    await otro.cerrar();
+
+    await page.goto("/modulos");
+    await page.waitForURL(/motivo=expirada/);
+    const cookies = await page.context().cookies();
+    expect(cookies.some((c) => c.name === "__Host-echo_sesion")).toBe(false);
+
+    // «Volver al inicio» solo se ve desde escritorio; en móvil el logo lleva al inicio.
+    const volver = page.getByRole("link", { name: "Volver al inicio" });
+    if (await volver.isVisible()) await volver.click();
+    else await page.goto("/");
+    await page.waitForURL((url) => url.pathname === "/");
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  });
+
   test("aceptación pendiente (INV-30): el formulario y el layout llevan a /aceptar", async ({ page }) => {
     await page.goto("/iniciar-sesion");
     await entrar(page, ALUMNA, CONTRASENA);
