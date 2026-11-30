@@ -133,6 +133,34 @@ test.describe("SCR-09 a SCR-16 y aviso de sesión", () => {
     await page.waitForURL("**/mis-resultados?**desde=06%2F11%2F2026**");
   });
 
+  test("SCR-15 · Filtro de fechas: «Hasta» no puede ser anterior a «Desde» y el aviso no mueve los campos", async ({ page }) => {
+    await escenario("examen-en-espera");
+    await entrar(page);
+    await page.goto("/mis-resultados");
+    const desde = page.getByLabel("Desde", { exact: false });
+    const hasta = page.getByLabel("Hasta", { exact: false });
+    await expect(desde).toBeVisible();
+    const alturaAntes = (await desde.boundingBox())?.y;
+    expect(alturaAntes).toBeDefined();
+
+    await desde.fill("30/11/2026");
+    await hasta.fill("28/11/2026");
+    await page.getByRole("button", { name: "Aplicar" }).click();
+    await expect(page.getByText("No puede ser anterior a «Desde» (30/11/2026).")).toBeVisible();
+    await expect(hasta).toHaveAttribute("aria-invalid", "true");
+    await expect(hasta).toBeFocused();
+    await expect(page).toHaveURL(/\/mis-resultados$/);
+    // El aviso crece hacia abajo: los campos se quedan donde estaban.
+    expect((await desde.boundingBox())?.y).toBeCloseTo(alturaAntes ?? 0, 0);
+    await revisarAccesibilidad(page);
+
+    // Al corregir «Desde», el aviso de «Hasta» se quita solo y el filtro se aplica.
+    await desde.fill("27/11/2026");
+    await expect(hasta).not.toHaveAttribute("aria-invalid", "true");
+    await page.getByRole("button", { name: "Aplicar" }).click();
+    await page.waitForURL("**/mis-resultados?**hasta=28%2F11%2F2026**");
+  });
+
   test("SCR-15 · Sin intentos muestra el estado vacío", async ({ page }) => {
     await escenario("nuevo");
     await entrar(page);
