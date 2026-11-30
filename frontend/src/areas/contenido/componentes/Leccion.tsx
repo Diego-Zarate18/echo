@@ -13,6 +13,9 @@ import { dibujarBloques } from "@/lib/markdown/renderizar";
 import { cargarCurso, cargarLeccion, cargarModulo } from "../datos/modulos";
 import { AvanceDeLeccion, TerminarLeccion } from "./AvanceDeLeccion";
 
+/** Anterior y Siguiente llevan el título de la sección: pueden partirse en dos líneas y no deben salirse de la tarjeta. */
+const BOTON_SECCION = "h-auto! min-h-12 shrink! whitespace-normal! py-2 text-center sm:max-w-[calc(50%-0.375rem)]";
+
 type Consulta = { [llave: string]: string | string[] | undefined };
 
 export function LeccionCargando() {
@@ -200,14 +203,14 @@ export async function Leccion({
             ) : null}
             <nav aria-label="Secciones" className="flex flex-col gap-3 sm:flex-row sm:justify-between">
               {actual > 1 ? (
-                <Boton variante="contornoClaro" tamano="mediano" href={`${base}?seccion=${actual - 1}`}>
+                <Boton variante="contornoClaro" tamano="mediano" href={`${base}?seccion=${actual - 1}`} className={BOTON_SECCION}>
                   Anterior: {leccion.secciones[actual - 2].titulo}
                 </Boton>
               ) : (
                 <span />
               )}
               {actual < total ? (
-                <Boton variante="cafe" tamano="mediano" href={`${base}?seccion=${actual + 1}`}>
+                <Boton variante="cafe" tamano="mediano" href={`${base}?seccion=${actual + 1}`} className={BOTON_SECCION}>
                   Siguiente: {leccion.secciones[actual].titulo}
                 </Boton>
               ) : terminada ? (
